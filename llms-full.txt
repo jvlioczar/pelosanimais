@@ -1,6 +1,6 @@
 # Guia de Argumentação Pelos Animais
 
-> Os mais de 290 argumentos do catálogo, com a frase, a falha principal e o endereço da resposta. Famílias em ordem; códigos DIR contestam o núcleo moral e códigos IND discutem saúde, ambiente, economia ou quem defende o veganismo.
+> Os mais de 300 argumentos do catálogo, com a frase, a falha principal e o endereço da resposta. Famílias em ordem; códigos DIR contestam o núcleo moral e códigos IND discutem saúde, ambiente, economia ou quem defende o veganismo.
 
 Licença: textos originais sob CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cite "Guia de Argumentação Pelos Animais" com link.
 
@@ -101,6 +101,7 @@ O costume justifica?
 - [D13. O sacrifício de animais em rituais religiosos é liberdade de culto](https://pelosanimais.biblioverse.org/argumentos/o-sacrificio-de-animais-em-rituais-religiosos-e-liberdade-de-culto.html) (DIR): A liberdade de culto responde se o Estado pode proibir o rito, e não se matar o animal é justo; essa pergunta vale igualmente para o rito e para o matadouro, e criticar só as religiões afro-brasileiras é incoerente
 - [D14. Vou pagar pelos meus erros na próxima vida](https://pelosanimais.biblioverse.org/argumentos/vou-pagar-pelos-meus-erros-na-proxima-vida.html) (DIR): A frase admite o erro e adia a conta, mas quem paga agora é o animal; as tradições do carma ensinam a não violência
 - [D15. Ser vegano não faz você mais evoluído espiritualmente](https://pelosanimais.biblioverse.org/argumentos/ser-vegano-nao-faz-voce-mais-evoluido-espiritualmente.html) (IND): Troca a pergunta: o ponto não é quem está mais evoluído, e sim se causar sofrimento e morte evitáveis a animais inocentes tem justificativa
+- [D16. Defendo a não intervenção em culturas alheias](https://pelosanimais.biblioverse.org/argumentos/defendo-a-nao-intervencao-em-culturas-alheias.html) (DIR): Ninguém aplica a não intervenção a tudo: apoiamos o fim da escravidão e do casamento infantil; dentro de cada cultura há vítimas e dissidentes, os animais não têm voz, e intervir pode ser diálogo, boicote e apoio a quem luta de dentro, começando pela própria cultura.
 
 ## E. Relativismo, liberdade e evasões (Parte mista)
 
@@ -236,6 +237,7 @@ E fora do prato?
 - [I35. Ter pet também é exploração, e seu gato come carne](https://pelosanimais.biblioverse.org/argumentos/ter-pet-tambem-e-exploracao-e-seu-gato-come-carne.html) (IND): Adotar e cuidar difere de criar para usar; gatos precisam de nutrientes, não de carne, e nada disso autoriza comer animais
 - [I36. A coleira de choque é só um estímulo, não machuca o cachorro](https://pelosanimais.biblioverse.org/argumentos/a-coleira-de-choque-e-so-um-estimulo-nao-machuca-o-cachorro.html) (DIR): Ela funciona porque incomoda, não trata a causa do latido, e o treino com recompensa funciona tão bem ou melhor
 - [I37. Dar comida vegana para cachorro e gato é maus-tratos](https://pelosanimais.biblioverse.org/argumentos/dar-comida-vegana-para-cachorro-e-gato-e-maus-tratos.html) (DIR): Cães são onívoros e podem ter dieta vegana completa com acompanhamento; para gatos a cautela é justificada, e nada disso muda o prato humano
+- [I38. A castração obrigatória não combina com os direitos animais](https://pelosanimais.biblioverse.org/argumentos/a-castracao-obrigatoria-nao-combina-com-os-direitos-animais.html) (IND): Na maioria dos casos os benefícios são maiores, para o animal e para os que nasceriam sem lar; a criança vai decidir sobre a própria reprodução, o animal nunca vai, e não castrar também é decidir por ele; exceções pedem critério veterinário, e responsabilizar os humanos vem junto.
 
 ## J. Praticidade, economia e sociedade (Parte mista)
 
