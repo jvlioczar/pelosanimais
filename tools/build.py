@@ -925,7 +925,7 @@ def dados(path, title, desc, url, tipo, trilha, pergunta=None):
                       'jobTitle': L('Designer gráfico e ativista pelos animais', 'Graphic designer and animal advocate'),
                       'sameAs': ['https://www.instagram.com/sencientista/'],
                       'knowsAbout': L(['Ética animal', 'Veganismo', 'Sencientismo', 'Antiespecismo'], ['Animal ethics', 'Veganism', 'Sentientism', 'Antispeciesism'])})
-        if os.path.exists(os.path.join(ROOT, LIVRO_PDF)):
+        if not EN and os.path.exists(os.path.join(ROOT, LIVRO_PDF)):
             import livro_textos
             grafo.append({'@type': 'Book', '@id': SITE_PT + '/#livro', 'name': 'Guia de Argumentação Pelos Animais',
                           'alternativeHeadline': 'Respostas a mais de 290 argumentos contra o veganismo e o antiespecismo', 'isbn': livro_textos.ISBN.replace('-', ''),
@@ -1710,10 +1710,10 @@ def raciocinio():
 LIVRO_PDF = 'livro/guia-de-argumentacao-pelos-animais.pdf'  # copiado do _livro por tools/livro.py; só existe no site em português
 
 def livro_html():
-    """Tópico "O livro" do Sobre: capa, ISBN e o PDF para baixar. O inglês aponta para o PDF do site em português."""
+    """Tópico "O livro" do Sobre: capa, ISBN e o PDF para baixar. Só no site em português."""
     import livro_textos
     arq = os.path.join(ROOT, LIVRO_PDF)
-    if not os.path.exists(arq): return ''
+    if EN or not os.path.exists(arq): return ''  # o livro aparece só no site em português
     mb = f'{os.path.getsize(arq) / 1e6:.1f}'.replace('.', ',' if not EN else '.')
     try:
         import pymupdf; pags = len(pymupdf.open(arq))
