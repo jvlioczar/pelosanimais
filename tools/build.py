@@ -925,6 +925,12 @@ def dados(path, title, desc, url, tipo, trilha, pergunta=None):
                       'jobTitle': L('Designer gráfico e ativista pelos animais', 'Graphic designer and animal advocate'),
                       'sameAs': ['https://www.instagram.com/sencientista/'],
                       'knowsAbout': L(['Ética animal', 'Veganismo', 'Sencientismo', 'Antiespecismo'], ['Animal ethics', 'Veganism', 'Sentientism', 'Antispeciesism'])})
+        if os.path.exists(os.path.join(ROOT, LIVRO_PDF)):
+            import livro_textos
+            grafo.append({'@type': 'Book', '@id': SITE_PT + '/#livro', 'name': 'Guia de Argumentação Pelos Animais',
+                          'alternativeHeadline': 'Respostas a mais de 290 argumentos contra o veganismo e o antiespecismo', 'isbn': livro_textos.ISBN.replace('-', ''),
+                          'bookFormat': 'https://schema.org/EBook', 'inLanguage': 'pt-BR', 'author': {'@id': SITE + '/#autor'}, 'datePublished': '2026',
+                          'url': f'{SITE_PT}/{LIVRO_PDF}', 'image': f'{SITE_PT}/livro/capa.webp', 'isAccessibleForFree': True, 'license': LICENCA})
     return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': grafo}, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 def chave(path):
@@ -1701,6 +1707,26 @@ def raciocinio():
 <div class="rac-lista">{lista}</div></div></section>'''
     page('raciocinio.html', 'O raciocínio antivegano', L('Para onde vai cada argumento antivegano depois de respondido: um guia interativo das conexões entre as objeções, até as três raízes onde quase toda conversa termina.', 'Where each anti-vegan argument goes once it is answered: an interactive guide to the connections between objections, down to the three roots where almost every conversation ends.'), corpo, 'raciocinio.html')
 
+LIVRO_PDF = 'livro/guia-de-argumentacao-pelos-animais.pdf'  # copiado do _livro por tools/livro.py; só existe no site em português
+
+def livro_html():
+    """Tópico "O livro" do Sobre: capa, ISBN e o PDF para baixar. O inglês aponta para o PDF do site em português."""
+    import livro_textos
+    arq = os.path.join(ROOT, LIVRO_PDF)
+    if not os.path.exists(arq): return ''
+    mb = f'{os.path.getsize(arq) / 1e6:.1f}'.replace('.', ',' if not EN else '.')
+    try:
+        import pymupdf; pags = len(pymupdf.open(arq))
+    except Exception: pags = 0
+    url = LIVRO_PDF if not EN else f'{SITE_PT}/{LIVRO_PDF}'
+    capa = 'livro/capa.webp' if not EN else f'{SITE_PT}/livro/capa.webp'
+    dados = ' · '.join(x for x in [f'ISBN {livro_textos.ISBN}', L(f'{pags} páginas', f'{pags} pages') if pags else '', f'PDF, {mb} MB'] if x)
+    texto = L('<p>O essencial do guia também está em livro: <strong>Guia de Argumentação Pelos Animais: respostas a mais de 290 argumentos contra o veganismo e o antiespecismo</strong>. São um argumento por página, com a frase como ela costuma ser dita, a falha principal, uma réplica para usar na hora e uma pergunta para manter a conversa aberta. Cada página tem um link para o capítulo completo no site, que continua sendo a versão mais completa e atualizada.</p><p>O PDF é gratuito e segue a mesma licença do site.</p>',
+              '<p>The essentials of the guide are also available as a book, in Portuguese: <strong>Guia de Argumentação Pelos Animais</strong> (answers to more than 290 arguments against veganism and antispeciesism). Each page has one argument, with the sentence as it is usually said, the main flaw, a reply to use on the spot and a question to keep the conversation open, plus a link to the full chapter on the Portuguese site.</p><p>The PDF is free and under the same license as the site.</p>')
+    botao = L('Baixar o livro (PDF)', 'Download the book (PDF, in Portuguese)')
+    return (f'<div class="livro-box"><a href="{url}" download><img src="{capa}" width="240" height="340" loading="lazy" alt="{L("Capa do livro", "Book cover")}"/></a>'
+            f'<div>{texto}<p class="livro-dados">{dados}</p><a class="btn" href="{url}" download>{botao}</a></div></div>')
+
 def sobre():
     n_cap = len(set(CAPS) & set(ARGS))
     CONTEM = L(f'<p>São mais de {MAIS_N} argumentos catalogados, cada um com suas formas comuns e sua falha principal, e {"todos têm" if n_cap >= len(ARGS) else f"{n_cap} têm"} capítulo completo: a réplica, a desmontagem passo a passo, os erros e vieses, os testes de coerência e as conexões com os outros argumentos. O guia também traz {len(RUINS)} argumentos ruins que veganos deveriam abandonar e uma seção sobre o que vai além do veganismo.</p>',
@@ -1726,7 +1752,8 @@ def sobre():
     T['privacidade'] += '<p>Parte da <a href="https://biblioverse.org">BiblioVerse</a>.</p>' if not EN else ''
     T['autor'] = autor_html()
     T['projetos'] = projetos_html()
-    GRUPOS = [(L('O guia', 'The guide'), [('projeto', L('O projeto', 'The project')), ('contem', L('O que o guia contém', 'What the guide contains')), ('como-usar', L('Como usar o site', 'How to use the site'))]),
+    T['livro'] = livro_html()
+    GRUPOS = [(L('O guia', 'The guide'), [('projeto', L('O projeto', 'The project')), ('contem', L('O que o guia contém', 'What the guide contains')), ('como-usar', L('Como usar o site', 'How to use the site'))] + ([('livro', L('O livro', 'The book'))] if livro_html() else [])),
               (L('Método', 'Method'), [('abordagem', L('A abordagem', 'The approach')), ('fontes', L('Sobre as fontes', 'About the sources')), ('tom', L('Sobre o tom', 'About the tone'))]),
               (L('O autor', 'The author'), [('autor', L('O autor', 'The author'))]),
               (L('Outros projetos', 'Other projects'), [('projetos', L('Outros projetos', 'Other projects'))]),

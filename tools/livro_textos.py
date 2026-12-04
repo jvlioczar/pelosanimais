@@ -39,6 +39,8 @@ SOBRE_PROJETO = """O Guia de Argumentação Pelos Animais foi lançado em novemb
 
 O guia segue a filosofia analítica, com conceitos claros e premissas apoiadas em evidência, e o sencientismo: importa moralmente quem pode ter experiências boas ou ruins, seja qual for a espécie."""
 
+ISBN = '978-65-02-53485-4'  # registrado para "mais de 290 argumentos"; o código de barras da contracapa é gerado a partir dele
+
 CONTRACAPA = """Toda objeção merece ser levada a sério.
 
 Este livro reúne mais de 290 argumentos usados contra o veganismo e o antiespecismo, um por página: a frase como ela costuma ser dita, a falha principal, uma réplica para usar na hora e uma pergunta para manter a conversa aberta.

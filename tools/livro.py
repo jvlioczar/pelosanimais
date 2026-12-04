@@ -15,6 +15,14 @@ sys.path.insert(0, AQUI)
 import build as B  # noqa: E402
 import livro_textos as T  # noqa: E402
 
+# O livro tem no máximo 299 argumentos (o ISBN foi registrado com "mais de 290"). A lista fica congelada em
+# data/livro_codigos.json: argumentos novos do site só entram no livro se forem acrescentados lá.
+import json as _json  # noqa: E402
+_LIVRO = set(_json.load(open(os.path.join(RAIZ, 'data', 'livro_codigos.json'), encoding='utf-8'))['codigos'])
+assert len(_LIVRO) <= 299, len(_LIVRO)
+B.ORDEM = [c for c in B.ORDEM if c in _LIVRO]
+B.ARGS = {c: B.ARGS[c] for c in B.ORDEM}
+
 e = lambda s: html.escape(str(s), quote=True)
 FONTES = os.path.join(AQUI, 'fontes')
 uri = lambda *p: pathlib.Path(os.path.join(FONTES, *p)).as_uri()
@@ -25,6 +33,25 @@ PESOS = [('Mozilla Headline', 'mozillaheadline', 'MozillaHeadline[wdth,wght].ttf
          ('Inter', 'inter', 'Inter[opsz,wght].ttf', 'normal', {'opsz': 14}, (400, 500, 600, 700)),
          ('Inter', 'inter', 'Inter-Italic[opsz,wght].ttf', 'italic', {'opsz': 14}, (400, 500)),
          ('JetBrains Mono', 'jetbrainsmono', 'JetBrainsMono[wght].ttf', 'normal', {}, (500,))]
+
+
+def ean13_svg(isbn):
+    """Código de barras EAN-13 do ISBN em SVG (vetorial, nítido na impressão), com os dígitos embaixo."""
+    d = isbn.replace('-', '')
+    assert len(d) == 13 and sum(int(c) * (3 if i % 2 else 1) for i, c in enumerate(d)) % 10 == 0, isbn
+    L = ['0001101', '0011001', '0010011', '0111101', '0100011', '0110001', '0101111', '0111011', '0110111', '0001011']
+    R = [''.join('1' if b == '0' else '0' for b in x) for x in L]
+    G = [x[::-1] for x in R]
+    par = ['LLLLLL', 'LLGLGG', 'LLGGLG', 'LLGGGL', 'LGLLGG', 'LGGLLG', 'LGGGLL', 'LGLGLG', 'LGLGGL', 'LGGLGL'][int(d[0])]
+    bits = '101' + ''.join((L if par[i] == 'L' else G)[int(c)] for i, c in enumerate(d[1:7])) + '01010' + ''.join(R[int(c)] for c in d[7:]) + '101'
+    guarda = {*range(3), *range(45, 50), *range(92, 95)}
+    x0, barras = 9, []
+    for i, b in enumerate(bits):
+        if b == '1':
+            barras.append(f'<rect x="{x0 + i}" y="0" width="1" height="{58 if i in guarda else 52}"/>')
+    txt = (f'<text x="4" y="64">{d[0]}</text><text x="{x0 + 24}" y="64">{d[1:7]}</text><text x="{x0 + 70}" y="64">{d[7:]}</text>')
+    return (f'<svg class="ean" viewBox="0 0 113 66" xmlns="http://www.w3.org/2000/svg"><g fill="#000">{"".join(barras)}</g>'
+            f'<g font-family="JetBrains Mono, monospace" font-size="9" text-anchor="middle" fill="#000" style="letter-spacing:1.2px">{txt}</g></svg>')
 
 def fontes_estaticas():
     from fontTools.ttLib import TTFont
@@ -126,6 +153,11 @@ h1,h2,h3{font-family:var(--serif);color:var(--tinta);margin:0;line-height:1.08;l
 .capa h1 span,.contra h2 span{color:var(--amarelo)}
 .capa .sub{font:500 15pt/1.35 var(--sans);color:#d8e8cf;margin:0;max-width:112mm;text-wrap:balance}
 .capa .autor{font:600 14pt var(--sans);color:#fff;margin:auto 0 0}
+/* balões com as perguntas mais ouvidas pelos veganos, em volta do logo */
+.capa{position:relative}
+.balao{position:absolute;background:#fff;color:var(--tinta);font:600 7.6pt/1.15 var(--sans);padding:1.7mm 2.8mm;border-radius:3.2mm;white-space:nowrap;box-shadow:0 .6mm 1.6mm rgba(0,0,0,.25);z-index:2}
+.balao::after{content:"";position:absolute;bottom:-1.7mm;width:0;height:0;border-top:2mm solid #fff;border-left:1.6mm solid transparent;border-right:1.6mm solid transparent}
+.balao.e::after{right:3.5mm}.balao.d::after{left:3.5mm}
 .faixa{margin-top:auto;display:flex;gap:1.6mm;flex-wrap:wrap}
 .faixa i{width:7.2mm;height:7.2mm;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:700 8pt var(--sans);font-style:normal;color:#fff}
 .capa .pe,.contra .pe{margin-top:8mm;font:500 8pt var(--mono);color:#c6dcd3;display:flex;justify-content:space-between}
@@ -133,6 +165,10 @@ h1,h2,h3{font-family:var(--serif);color:var(--tinta);margin:0;line-height:1.08;l
 .contra p{max-width:108mm;text-wrap:balance}
 .contra .pe{justify-content:center;margin-top:24mm;font-size:11pt}
 .contra .pe a{color:#c6dcd3;text-decoration:none}
+.contra .isbn{margin-top:9mm;background:#fff;padding:2.2mm 3mm 1.6mm;border-radius:1.5mm;display:flex;flex-direction:column;align-items:center}
+.contra .isbn span{font:500 6.5pt var(--mono);color:#000;letter-spacing:.04em;margin-bottom:.8mm}
+.contra .ean{width:36mm;display:block}
+.contra .isbn+.pe{margin-top:9mm}
 .contra h2{color:#fff;font-size:20pt;margin:0 0 7mm}
 .contra p{font:400 10.5pt/1.55 var(--sans);color:#e6efe0;margin:0 0 3.6mm}
 .contra p:first-of-type{font:600 13pt/1.35 var(--serif);color:var(--amarelo)}
@@ -236,7 +272,7 @@ def gera():
               f'<p class="autor">{e(T.AUTOR)}</p><p class="ed">{e(T.EDITORA) + " · " if T.EDITORA else ""}{ANO}</p>', 'rosto', num=False)
         ficha = f'<div class="ficha"><pre>{e(T.FICHA.strip())}</pre></div>' if T.FICHA.strip() else ''  # o livro não tem ficha catalográfica
         L.add(f'<p><strong>{e(TITULO)}</strong></p>'
-              f'<p>© {ANO} {e(T.AUTOR)}<br/>{"Publicado por " + e(T.EDITORA) + ". " if T.EDITORA else ""}Edição digital de {B.ATUALIZADO[8:10]}/{B.ATUALIZADO[5:7]}/{ANO}.</p>'
+              f'<p>© {ANO} {e(T.AUTOR)}<br/>{"Publicado por " + e(T.EDITORA) + ". " if T.EDITORA else ""}Edição digital de {B.ATUALIZADO[8:10]}/{B.ATUALIZADO[5:7]}/{ANO}.<br/>ISBN {T.ISBN}</p>'
               f'<p>O conteúdo completo e atualizado deste livro está disponível gratuitamente em <a href="{B.SITE_PT}">{e(SITE)}</a>.</p>'
               '<p>Texto sob a licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a>: pode ser copiado, compartilhado e adaptado, inclusive para fins comerciais, desde que a fonte seja citada. Materiais de terceiros citados seguem as licenças de origem.</p>'
               '<p>Tipografias:<br/>Mozilla Headline, Inter e JetBrains Mono</p>'
@@ -315,9 +351,16 @@ def gera():
     L, num2 = monta(num)
     assert num == num2
     logo = re.sub(r'width="\d+" height="\d+"', 'width="100%" height="100%"', B.LOGO)
-    capa = (f'<div class="logo">{logo}</div><h1>Guia de<br/>Argumentação<br/><span>Pelos Animais</span></h1><p class="sub">{SUB_HTML}</p>'
+    # (texto, lado, distância da borda em mm, topo em mm, rotação em graus): todas são capítulos do guia
+    baloes = [('E a proteína?', 'e', 5, 13, -6), ('Planta não sente?', 'e', 2, 38, 4), ('E a B12?', 'e', 9, 63, -4),
+              ('Pra que temos caninos?', 'e', 2, 89, 3), ('E numa ilha deserta?', 'd', 3, 20, 5), ('Leão não come carne?', 'd', 2, 45, -4),
+              ('Mas não é caro?', 'd', 6, 70, 4), ('Um só faz diferença?', 'd', 2, 95, -3)]
+    baloes_html = ''.join(f'<span class="balao {l}" style="{"left" if l == "e" else "right"}:{x}mm;top:{y}mm;transform:rotate({r}deg)">{e(t)}</span>'
+                          for t, l, x, y, r in baloes)
+    capa = (baloes_html + f'<div class="logo">{logo}</div><h1>Guia de<br/>Argumentação<br/><span>Pelos Animais</span></h1><p class="sub">{SUB_HTML}</p>'
             f'<p class="autor">{e(T.AUTOR)}</p>')
     contra = (f'<h2>Guia de Argumentação<br/><span>Pelos Animais</span></h2>{paragrafos(T.CONTRACAPA.format(n=len(B.ARGS)))}'
+              f'<div class="isbn"><span>ISBN {T.ISBN}</span>{ean13_svg(T.ISBN)}</div>'
               f'<div class="pe"><a href="{B.SITE_PT}">{e(SITE)}</a></div>')
     corpo = f'<section class="pag capa">{capa}</section>{L.html()}<section class="pag contra">{contra}</section>'
     return f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"/><title>{e(TITULO)}</title><style>{CSS.replace('{FACES}', fontes_estaticas())}</style></head><body>{corpo}</body></html>', len(L.pags)
@@ -357,3 +400,11 @@ if __name__ == '__main__':
         nav.close()
     print(f'miolo: {n} páginas, mais capa e contracapa ->', pdf)
     print('ajustes:', ajustes)
+    # Cópia para o site (página Sobre): o PDF e a capa em WebP, em livro/ na raiz do site em português.
+    import shutil, pymupdf
+    from PIL import Image
+    site = os.path.join(RAIZ, 'livro'); os.makedirs(site, exist_ok=True)
+    shutil.copyfile(pdf, os.path.join(site, 'guia-de-argumentacao-pelos-animais.pdf'))
+    pix = pymupdf.open(pdf)[0].get_pixmap(dpi=120)
+    Image.frombytes('RGB', (pix.width, pix.height), pix.samples).resize((480, 680), Image.LANCZOS).save(os.path.join(site, 'capa.webp'), quality=86)
+    print('site:', site)
