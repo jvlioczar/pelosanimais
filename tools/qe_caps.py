@@ -1,4 +1,4 @@
-"""Títulos e caminhos dos capítulos do site Questão de Ética usados no bloco Aprofunde."""
+"""Títulos e caminhos dos capítulos do site Senciência e Ética usados no bloco Aprofunde."""
 QE_CAPS = {
     (1, 1): ('Um panorama geral do debate sobre a consideração moral dos animais', "v1/01-um-panorama-geral-do-debate-sobre-a-consideracao-moral.html"),
     (1, 2): ('O que importa é a espécie?', "v1/02-o-que-importa-e-a-especie.html"),

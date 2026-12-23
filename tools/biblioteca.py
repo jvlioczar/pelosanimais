@@ -11,7 +11,7 @@ LIVROS = [
     dict(t='Uma breve introdução à ética animal', st='Desde as questões clássicas até o que vem sendo discutido atualmente', a='Luciano Carlos Cunha', ano=2021, ed='Appris', lingua='PT', foco='rebater',
          d='Reúne os argumentos usados para defender o especismo e apresenta as objeções a cada um, para leigos e acadêmicos.', u='https://philarchive.org/rec/DOSUIA', ul='Resenha'),
     dict(t='Uma Jornada pela Ética Animal', st='Coleção em 12 volumes', a='Luciano Carlos Cunha', ano=2025, ed='Acesso aberto', lingua='PT', foco='rebater',
-         d='A coleção mais completa em português: cada capítulo examina uma objeção, e o volume XII resume as respostas em quadros. Base do site Questão de Ética.', u='https://questaodeetica.biblioverse.org/', ul='Ler grátis'),
+         d='A coleção mais completa em português: cada capítulo examina uma objeção, e o volume XII resume as respostas em quadros. Base do site Senciência e Ética.', u='https://sentienceandethics.org/pt/', ul='Ler grátis'),
     dict(t='Ética & Animais', st='Um guia de argumentação filosófica', a='Carlos Naconecy', ano=2006, ed='EDIPUCRS', lingua='PT', foco='etica',
          d='Apresenta as principais teorias éticas aplicadas aos animais, de Singer e Regan à ética do cuidado, para quem quer argumentar com base filosófica.', u='https://www.goodreads.com/work/quotes/36529914', ul='Sobre o livro'),
     dict(t='30 Non-Vegan Excuses & How to Respond to Them', st='30 desculpas de não veganos e como respondê-las', a='Ed Winters', ano=2020, ed='E-book gratuito', lingua='EN', foco='rebater',
@@ -43,7 +43,7 @@ LIVROS = [
 ]
 
 SITES = [
-    ('Questão de Ética', 'As 248 objeções da coleção de Luciano Carlos Cunha, com respostas', 'https://questaodeetica.biblioverse.org/desbancando.html'),
+    ('Senciência e Ética', 'As 248 objeções da coleção de Luciano Carlos Cunha, com respostas', 'https://sentienceandethics.org/pt/desbancando.html'),
     ('Senciência', 'Textos sobre ética animal e especismo', 'https://senciencia.org/'),
     ('Veganismos', 'Publicação no Medium sobre veganismo e ética animal', 'https://medium.com/veganismo-s'),
     ('Argumentos em defesa dos animais', 'Respostas organizadas por tema', 'https://www.alyssonaugusto.com.br/argumentos'),

@@ -129,16 +129,16 @@ def llms(site, nome, desc):
           ('Map of connections', 'map.html'), ('Fallacies', 'fallacies.html'), ('Biases', 'biases.html'), ('Glossary', 'glossary.html'), ('Library', 'library.html')]
     return f'# {nome}\n\n> {desc}\n\n## Main pages\n' + ''.join(f'- [{t}]({site}/{u})\n' for t, u in ls) + f'\nPortuguese version: {SITE_PT}/\n'
 
-# ---------- Questão de Ética in English ----------
-_QE_LOCAL = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), 'jornadaeticaanimal', 'en')
+# ---------- Sentience and Ethics in English ----------
+_QE_LOCAL = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), 'jornadaeticaanimal')
 def qe(vol, cap):
-    """(title, url) of a chapter of the English edition of Questão de Ética, or None if it can't be found locally."""
+    """(title, url) of a chapter of the English edition of Sentience and Ethics, or None if it can't be found locally."""
     import glob, html as _h
     achados = glob.glob(os.path.join(_QE_LOCAL, f'v{vol}', f'{cap:02d}-*.html'))
     if not achados: return None
     t = re.search(r'<title>(.*?)</title>', open(achados[0], encoding='utf-8').read())
     titulo = _h.unescape(t[1]).split(' · ')[0] if t else os.path.basename(achados[0])
-    return titulo, f'https://questaodeetica.biblioverse.org/en/v{vol}/{os.path.basename(achados[0])}'
+    return titulo, f'https://sentienceandethics.org/v{vol}/{os.path.basename(achados[0])}'
 
 # ---------- data swap ----------
 def aplica(g):
