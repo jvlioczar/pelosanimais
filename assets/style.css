@@ -282,7 +282,7 @@ details.item[open]{background:var(--cartao);border-radius:10px;box-shadow:inset 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* ---------- identidade: creme, verde-tinta, marca-texto, lilás e laranja ---------- */
-:root{--serif:'Mozilla Headline',system-ui,sans-serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--amarelo:#ffeb5b;--lilas:#d6ecfb;--laranja:#d9602a;--tinta2:#173300}
+:root{--serif:'Mozilla Headline',system-ui,sans-serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--amarelo:#ffeb5b;--lilas:#d6ecfb;--laranja:#c04f1c;--tinta2:#173300}
 body{color:#173300;font-size:16.5px}
 h1,h2{font-weight:800;color:var(--tinta2);letter-spacing:-.02em;font-variation-settings:normal}h3{font-weight:700;font-variation-settings:normal}
 h1{font-size:clamp(2.3rem,5.4vw,4rem)}h2{font-size:clamp(1.8rem,3.8vw,3rem)}
@@ -608,6 +608,8 @@ details.item summary:hover{background:#ffeb5b66}details.item[open]{background:#f
 @media(max-width:760px){.barra-f{position:sticky;top:var(--barra-top,80px);padding-bottom:6px}}
 /* Celular estreito: cabeçalho cabe em 375px sem empurrar o botão do menu para fora da tela */
 @media(max-width:420px){.marca{font-size:.84rem;padding-right:12px;gap:8px}.bbusca{padding:7px 11px}.idioma{margin-left:0}.hamb{margin-right:0}}
+/* Celular pequeno (320px): marca, busca, idioma e menu um pouco menores, todos dentro da pílula */
+@media(max-width:374px){.topo-in{gap:4px}.marca{font-size:.74rem;padding:6px 8px 6px 6px;gap:6px}.marca svg{width:26px;height:26px}.bbusca{padding:6px 8px}.idioma{padding:5px 6px}.hamb{font-size:1.4rem;padding-inline:4px}}
 
 .glos-filtros input{flex:1 1 240px}.glos-filtros .sel{flex:0 1 260px}#gn{font-size:.9rem;color:var(--tinta2)}
 .glos-az{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 18px}.glos-az a{min-width:34px;text-align:center;padding:5px 8px;border:1.5px solid var(--tinta);border-radius:8px;font:700 .9rem var(--sans);text-decoration:none;color:var(--tinta);background:var(--cartao)}.glos-az a:hover{background:var(--amarelo,#ffeb5b)}.glos-az a.off{opacity:.3;pointer-events:none}

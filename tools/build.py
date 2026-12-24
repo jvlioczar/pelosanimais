@@ -1030,7 +1030,7 @@ def page(path, title, desc, corpo, atual='', tipo='WebPage', trilha=(), pergunta
 <button class="bbusca" type="button" aria-label="Buscar um argumento">{LUPA}<span> Buscar</span> <kbd>Ctrl K</kbd></button>
 {idioma}<button class="hamb" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
 </div></header>
-<div id="busca" hidden><div class="bcx" role="dialog" aria-label="Buscar um argumento"><input id="q" type="search" placeholder="Digite a frase que você ouviu" autocomplete="off"/><div class="res" id="res"></div></div></div>
+<div id="busca" hidden><div class="bcx" role="dialog" aria-label="Buscar um argumento"><input id="q" type="search" aria-label="Buscar um argumento" placeholder="Digite a frase que você ouviu" autocomplete="off"/><div class="res" id="res"></div></div></div>
 <main id="main">{corpo}</main>
 <footer class="rodape"><div class="wrap rodape-in">
 <div><strong>{NOME}</strong><p>Os argumentos usados para justificar a exploração animal, na sua versão mais forte, com o que acertam e onde falham.</p><p>Parte da <a href="https://biblioverse.org">BiblioVerse</a>.</p>{L(f'<p class="licenca">Textos e imagens originais sob licença <a rel="license noopener" href="{LICENCA}" target="_blank">CC BY 4.0</a>: compartilhe e adapte, citando a fonte. Material de terceiros citado ou linkado segue a licença de origem.</p>', f'<p class="licenca">Original texts and images licensed under <a rel="license noopener" href="{LICENCA}" target="_blank">CC BY 4.0</a>: share and adapt with attribution. Third-party material quoted or linked keeps its own license.</p>')}</div>
