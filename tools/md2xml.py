@@ -7,7 +7,7 @@ import glob, html, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = lambda s: html.escape(s, quote=True)
-INLINE = re.compile(r'\*\*(.+?)\*\*|\*(.+?)\*|\[(.+?)\]\((\S+?)\)')
+INLINE = re.compile(r'\*\*(.+?)\*\*|\*(.+?)\*|\[(.+?)\]\(((?:[^()\s]|\([^()\s]*\))+)\)')
 
 def runs(s):
     """Texto em <text>, um por trecho com a mesma marcação."""
@@ -17,7 +17,7 @@ def runs(s):
         if m[1] is not None: out.append(f'<text><bold>{e(m[1])}</bold></text>')
         elif m[2] is not None: out.append(f'<text><italic>{e(m[2])}</italic></text>')
         else:
-            dentro = re.sub(r'^\*(.+)\*$', r'<italic>\1</italic>', e(m[3]))
+            dentro = re.sub(r'\*(.+?)\*', r'<italic>\1</italic>', e(m[3]))
             out.append(f'<text><link href="{e(m[4])}">{dentro}</link></text>')
         pos = m.end()
     if pos < len(s): out.append(f'<text>{e(s[pos:])}</text>')

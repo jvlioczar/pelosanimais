@@ -145,7 +145,7 @@ PROJETOS_PT = [('Ética Para Iniciantes', 'https://eticaparainiciantes.bibliover
 PROJETOS_EN = [('Ethics for Beginners', 'https://eticaparainiciantes.biblioverse.org', 'a three-level guide to ethics: theories, the moral circle, big dilemmas and philosophers, always with sources. In Portuguese.'),
     ('Politics for Beginners', 'https://politicaparainiciantes.biblioverse.org', 'a three-level guide to politics, with interactive tools and dossiers on the Brazilian parties. In Portuguese.'),
     ('Science for Beginners', 'https://cienciaparainiciantes.biblioverse.org', 'a three-level guide to science: the scientific method, evidence and how to tell science from pseudoscience. In Portuguese.'),
-    ('Sentience and Ethics', 'https://sentienceandethics.org/', 'the book-site of the 12 volumes of Uma Jornada pela Ética Animal, by Luciano Carlos Cunha, with lessons and quizzes.'),
+    ('Sentience and Ethics', 'https://sentienceandethics.org/', 'the book-site of the 12 volumes of A Journey Through Animal Ethics, by Luciano Carlos Cunha, with lessons and quizzes.'),
     ('Ethical Food Guide', 'https://ethicalfood.biblioverse.org', 'a directory and map of alternative-protein companies around the world.')]
 
 def projetos_html():
@@ -1313,7 +1313,7 @@ def treino():
          L('Poder fazer não mostra que se deve fazer: o corpo também consegue ferir, e isso não autoriza ferir.', 'Being able to do something does not show that one should: the body can also hurt others, and that does not license hurting them.')),
         ('C5', L('Na natureza é assim. Vai pedir para o leão virar vegano?', "That's how nature works. Are you going to ask the lion to go vegan?"),
          L('O que outros animais fazem também é permitido para nós.', 'What other animals do is also allowed for us.'),
-         L('O leão não tem escolha nem avalia o que faz; nós temos, e não tomamos os animais como modelo para outras condutas.', 'The lion has no choice and does not weigh what it does; we do, and we do not take animals as a model for other conduct.')),
+         L('O leão não tem escolha nem avalia o que faz; nós temos, e não tomamos os animais como modelo para outras condutas.', 'The lion has no choice and does not weigh what they do; we do, and we do not take animals as a model for other conduct.')),
         ('C9', L('Sobrevive o mais forte. É a lei da selva. Os fracos servem aos fortes.', 'Survival of the fittest. It\'s the law of the jungle. The weak serve the strong.'),
          L('Quem é mais forte tem o direito de usar quem é mais fraco.', 'Whoever is stronger has the right to use whoever is weaker.'),
          L('A mesma premissa autorizaria qualquer abuso contra pessoas mais fracas; a ética existe justamente para pôr limites à força.', 'The same premise would license any abuse of weaker people; ethics exists precisely to put limits on force.')),

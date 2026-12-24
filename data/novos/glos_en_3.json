@@ -86,14 +86,14 @@
 {
 "i": 198,
 "termo": "Ethology",
-"def": "The science that studies animal behavior in its natural environment.",
+"def": "The science that studies the behavior of animals in their natural environment.",
 "com": "By revealing complex behaviors (play, grief, cooperation), ethology has eroded the idea that only humans have a rich emotional and social life.",
 "pt": "Etologia"
 },
 {
 "i": 199,
 "termo": "Euthanasia",
-"def": "The controlled induction of an animal's death, generally to spare it from suffering; distinct from slaughter, which aims at consumption or production.",
+"def": "The controlled induction of an animal's death, generally to spare them from suffering; distinct from slaughter, which aims at consumption or production.",
 "com": "It is truly euthanasia only when death is in the animal's own interest, as in untreatable suffering. Killing healthy animals for lack of space, at the end of an experiment or because they are no longer profitable is something else, even when the method is painless, and calling it euthanasia is a euphemism. See No-kill shelter, Euphemism and Slaughter.",
 "pt": "Eutanásia"
 },
@@ -457,8 +457,8 @@
 {
 "i": 251,
 "termo": "Individual",
-"def": "A unique and distinct being within a species, with its own identity, experiences and interests; the central unit of analysis in animal ethics, as opposed to approaches that think in terms of species or populations.",
-"com": "This emphasis on the individual, rather than on the species or the population, is one of the pillars of sentientism: what matters morally are the interests of each particular sentient being, not the category to which it belongs.",
+"def": "A unique and distinct being within a species, with their own identity, experiences and interests; the central unit of analysis in animal ethics, as opposed to approaches that think in terms of species or populations.",
+"com": "This emphasis on the individual, rather than on the species or the population, is one of the pillars of sentientism: what matters morally are the interests of each particular sentient being, not the category to which they belong.",
 "pt": "Indivíduo"
 },
 {

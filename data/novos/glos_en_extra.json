@@ -137,7 +137,7 @@
  {
   "pt": "Argumento direto",
   "termo": "Direct argument",
-  "def": "An argument that challenges the moral core: whether animals feel, whether the individual animal counts and whether using or killing it is wrong.",
+  "def": "An argument that challenges the moral core: whether animals feel, whether the individual animal counts and whether using or killing them is wrong.",
   "com": "It is the ground on which the ethical question about animals is decided."
  },
  {
@@ -150,7 +150,7 @@
   "pt": "Natureza idílica",
   "termo": "Idyllic nature",
   "def": "The view that the lives of animals in nature are, in general, good and happy, in balance and free of significant suffering.",
-  "com": "It is the popular and default view, supported by skewed images: large, charismatic animals appear far more often on covers and in documentaries than most wild animals, which are invertebrates and have many offspring, almost all dying early. Oscar Horta and Animal Ethics criticize this view. The opposite view, that suffering predominates in nature, is also disputed: Zach Groff and Yew-Kwang Ng (2019) found an error in Ng's 1995 model and concluded that the balance is uncertain, and Heather Browning and Walter Veit (2023) argue that wild lives may be considerably more positive than assumed. Luciano Carlos Cunha (2022) answers that, even with a positive balance, there would still be reasons to help the animals who suffer, and points out that the idea of a balance of nature has no clear definition in ecology. See Welfare biology, Ecological balance and Wild animal suffering."
+  "com": "It is the popular and default view, supported by skewed images: large, charismatic animals appear far more often on covers and in documentaries than most wild animals, who are invertebrates and have many offspring, almost all dying early. Oscar Horta and Animal Ethics criticize this view. The opposite view, that suffering predominates in nature, is also disputed: Zach Groff and Yew-Kwang Ng (2019) found an error in Ng's 1995 model and concluded that the balance is uncertain, and Heather Browning and Walter Veit (2023) argue that wild lives may be considerably more positive than assumed. Luciano Carlos Cunha (2022) answers that, even with a positive balance, there would still be reasons to help the animals who suffer, and points out that the idea of a balance of nature has no clear definition in ecology. See Welfare biology, Ecological balance and Wild animal suffering."
  },
  {
   "pt": "Referente ausente",
@@ -161,13 +161,13 @@
  {
   "pt": "Carbonismo",
   "termo": "Carbonism",
-  "def": "a form of substratism that gives less weight to the good of a sentient being because its body is not organic, carbon-based.",
+  "def": "a form of substratism that gives less weight to the good of a sentient being because their body is not organic, carbon-based.",
   "com": "It stands to substratism as anthropocentrism stands to speciesism: the particular case that privileges one's own group. If what matters is the capacity to be harmed or benefited, the material the body is made of decides nothing. See Substratism, Speciesism and Sentience in AI and digital systems."
  },
  {
   "pt": "Substratismo",
   "termo": "Substratism",
-  "def": "giving different weight to the good of a sentient being according to the substrate its body is made of, biological or digital, for example.",
+  "def": "giving different weight to the good of a sentient being according to the substrate their body is made of, biological or digital, for example.",
   "com": "The parallel is direct: just as speciesism uses species as the criterion, and species says nothing about the capacity to suffer, substratism uses the material of the body, which says nothing either. The legitimate question is a different, empirical one: is that being sentient? See Carbonism, Speciesism and Sentience in robots."
  },
  {
@@ -192,7 +192,7 @@
   "pt": "Dieta vegana",
   "termo": "Vegan diet",
   "def": "A diet without any animal products: no meat, fish, seafood, dairy, eggs or honey. It is the dietary part of veganism, which also rejects animal exploitation in clothing, entertainment and other uses.",
-  "com": "Well planned, it is considered adequate at all stages of life by bodies such as the US Academy of Nutrition and Dietetics, with vitamin B12 supplementation. People who follow it for health, without the ethical motivation, often use the term plant-based. See Veganism and Plant-based."
+  "com": "Well planned, it can be adequate for adults, according to bodies such as the US Academy of Nutrition and Dietetics, with vitamin B12 supplementation. People who follow it for health, without the ethical motivation, often use the term plant-based. See Veganism and Plant-based."
  },
  {
   "pt": "Dieta carnívora",
@@ -210,7 +210,7 @@
   "pt": "Parasitismo",
   "termo": "Parasitism",
   "def": "An ecological relationship in which one organism, the parasite, lives in or on another, the host, and feeds on it, harming it, usually without killing it right away.",
-  "com": "It is one of the most common ways of life in nature and a huge cause of suffering: worms, ticks and parasitoid wasp larvae, which eat the host alive from the inside, affect most wild animals. Recognizing this suffering is not defending parasitism or proposing to eradicate it now; it is asking how to help where it is already possible, as in treating injured or sick animals. See Predation and Wild animal suffering."
+  "com": "It is one of the most common ways of life in nature and a huge cause of suffering: worms, ticks and parasitoid wasp larvae, who eat the host alive from the inside, affect most wild animals. Recognizing this suffering is not defending parasitism or proposing to eradicate it now; it is asking how to help where it is already possible, as in treating injured or sick animals. See Predation and Wild animal suffering."
  },
  {
   "pt": "Ostroveganismo",
@@ -318,7 +318,7 @@
   "pt": "Antropomorfismo crítico",
   "termo": "Critical anthropomorphism",
   "def": "The conscious and controlled use of our own experience to form hypotheses about what an animal feels or thinks, which are then tested by observation and experiments; an approach associated with the ethologist Gordon Burghardt.",
-  "com": "It sits between two errors: projecting human feelings onto everything an animal does, and denying any mental life on principle. Critical anthropomorphism takes into account the biology and typical behavior of the species. A dog wagging its tail isn't necessarily happy, but a pig that avoids a place where it felt pain offers a clue that can be tested. See Anthropomorphism, Morgan's canon and Ethology."
+  "com": "It sits between two errors: projecting human feelings onto everything an animal does, and denying any mental life on principle. Critical anthropomorphism takes into account the biology and typical behavior of the species. A dog wagging their tail isn't necessarily happy, but a pig who avoids a place where they felt pain offers a clue that can be tested. See Anthropomorphism, Morgan's canon and Ethology."
  },
  {
   "pt": "Declaração de Cambridge sobre a Consciência",
@@ -354,7 +354,7 @@
   "pt": "Telos",
   "termo": "Telos",
   "def": "A Greek term for purpose or proper nature; in animal ethics, used by the philosopher Bernard Rollin for the set of needs and interests characteristic of each species, such as a pig's need to root or a hen's need to scratch and dust-bathe.",
-  "com": "Rollin argued that respecting an animal includes letting it live according to its nature, not only avoiding pain. The idea helps explain why confinement causes suffering even without injuries. Critics point out that genetic engineering can alter the telos itself, for instance by creating animals that tolerate confinement better, which shows the concept needs to be combined with attention to what the individual feels. See Psychological integrity, Animal confinement and Genetic engineering."
+  "com": "Rollin argued that respecting an animal includes letting them live according to their nature, not only avoiding pain. The idea helps explain why confinement causes suffering even without injuries. Critics point out that genetic engineering can alter the telos itself, for instance by creating animals who tolerate confinement better, which shows the concept needs to be combined with attention to what the individual feels. See Psychological integrity, Animal confinement and Genetic engineering."
  },
  {
   "pt": "Tamanhismo (sizeism)",
@@ -384,7 +384,7 @@
   "pt": "Relatório Brambell",
   "termo": "Brambell Report",
   "def": "A report by a British government committee, published in 1965, on the welfare of animals in intensive farming systems; it was a response to Ruth Harrison's book *Animal Machines* (1964).",
-  "com": "The report argued that every animal should at least be able to turn around, groom itself, get up, lie down and stretch its limbs, and it recognized that animals can suffer mentally. These ideas gave rise to the Five Freedoms, later formulated by the UK's Farm Animal Welfare Council. It is a landmark in the beginning of animal welfare science. See Five Freedoms, Animal welfare science and Animal confinement."
+  "com": "The report argued that every animal should at least be able to turn around, groom themselves, get up, lie down and stretch their limbs, and it recognized that animals can suffer mentally. These ideas gave rise to the Five Freedoms, later formulated by the UK's Farm Animal Welfare Council. It is a landmark in the beginning of animal welfare science. See Five Freedoms, Animal welfare science and Animal confinement."
  },
  {
   "pt": "Senciência na lei",
@@ -438,7 +438,7 @@
   "pt": "Objeção de consciência à experimentação animal",
   "termo": "Conscientious objection to animal experimentation",
   "def": "The right of students, teachers and professionals to refuse to take part in practices that use or kill animals, such as dissection in classes, without suffering academic or professional harm.",
-  "com": "Italy has had a law recognizing this right since 1993. In many courses, refusals opened the way to replacement methods, such as models, computer simulations and the bodies of animals that died of natural causes, and comparative studies have found no loss of learning with these methods. See Replacement methods, 3Rs and Vivisection."
+  "com": "Italy has had a law recognizing this right since 1993. In many courses, refusals opened the way to replacement methods, such as models, computer simulations and the bodies of animals who died of natural causes, and comparative studies have found no loss of learning with these methods. See Replacement methods, 3Rs and Vivisection."
  },
  {
   "pt": "Modelo animal",
@@ -450,7 +450,7 @@
   "pt": "Domesticação",
   "termo": "Domestication",
   "def": "The process, over many generations, by which animal populations came to live under human control and were modified by artificial selection; the dog was first, more than 15,000 years ago, and cattle, sheep, goats and pigs were domesticated around 10,000 years ago.",
-  "com": "Domestication changed bodies and behavior: hens that lay around 300 eggs a year, broiler chickens that grow so fast that many have leg problems, cows with enormous udders. A common argument says these animals exist thanks to us and so we may use them. But having brought someone into existence doesn't give the right to make them suffer. For veganism, ending exploitation doesn't mean releasing domesticated animals, but no longer breeding them for use and caring for those who already exist. See Artificial selection, Domestic animal and Sanctuary."
+  "com": "Domestication changed bodies and behavior: hens who lay around 300 eggs a year, broiler chickens who grow so fast that many have leg problems, cows with enormous udders. A common argument says these animals exist thanks to us and so we may use them. But having brought someone into existence doesn't give the right to make them suffer. For veganism, ending exploitation doesn't mean releasing domesticated animals, but no longer breeding them for use and caring for those who already exist. See Artificial selection, Domestic animal and Sanctuary."
  },
  {
   "pt": "Reprodução em cativeiro",
@@ -708,7 +708,7 @@
   "pt": "Nutrição animal",
   "termo": "Animal nutrition",
   "def": "The field that studies the nutritional needs of non-human animals and how to meet them through feeding.",
-  "com": "In animal farming, it focuses on making animals grow and produce more at the lowest cost, measuring feed conversion, how much feed becomes meat, milk or eggs. This conversion reveals an inefficiency: the animal spends most of what it eats on living, and only part becomes food for people. The same field also serves welfare, when it looks after the health of companion, rescued and sanctuary animals, and it is the field that studies whether foods without animal ingredients meet the needs of dogs and cats. See Nutrition, Feed, Vegan pet food and Zootechnics (animal science)."
+  "com": "In animal farming, it focuses on making animals grow and produce more at the lowest cost, measuring feed conversion, how much feed becomes meat, milk or eggs. This conversion reveals an inefficiency: the animal spends most of what they eat on living, and only part becomes food for people. The same field also serves welfare, when it looks after the health of companion, rescued and sanctuary animals, and it is the field that studies whether foods without animal ingredients meet the needs of dogs and cats. See Nutrition, Feed, Vegan pet food and Zootechnics (animal science)."
  },
  {
   "pt": "Psicologia animal",
@@ -798,7 +798,7 @@
   "pt": "Indústria da carne",
   "termo": "Meat industry",
   "def": "The set of companies and activities that breed, slaughter, process and sell animals as meat, from genetics and feed to meatpacking plants, distribution and advertising.",
-  "com": "It is one of the largest industries in the world: according to FAO data, more than 80 billion land animals are slaughtered each year for consumption, not counting fish, which are measured in tonnes. The sector is concentrated in a few companies, and one of them, Brazil's JBS, is the largest meat processor in the world; Brazil is also the largest exporter of beef and chicken. To protect its prices and image, the industry relies on lobbying, subsidies and advertising with happy animals, fights in court over the use of names like \"burger\" for plant-based products and, in the United States, backed laws that punish those who secretly film farms, several of which courts have struck down. The costs it doesn't pay fall on others: cattle ranching is the main driver of deforestation in the Amazon, and meatpacking workers face high rates of injury and psychological distress. Criticizing the industry isn't accusing each worker or small producer, who often have few alternatives. See Livestock industry, Industrial livestock farming, Lobby, Subsidies and Externality."
+  "com": "It is one of the largest industries in the world: according to FAO data, more than 80 billion land animals are slaughtered each year for consumption, not counting fish, who are measured in tonnes. The sector is concentrated in a few companies, and one of them, Brazil's JBS, is the largest meat processor in the world; Brazil is also the largest exporter of beef and chicken. To protect its prices and image, the industry relies on lobbying, subsidies and advertising with happy animals, fights in court over the use of names like \"burger\" for plant-based products and, in the United States, backed laws that punish those who secretly film farms, several of which courts have struck down. The costs it doesn't pay fall on others: cattle ranching is the main driver of deforestation in the Amazon, and meatpacking workers face high rates of injury and psychological distress. Criticizing the industry isn't accusing each worker or small producer, who often have few alternatives. See Livestock industry, Industrial livestock farming, Lobby, Subsidies and Externality."
  },
  {
   "pt": "Dano",
@@ -1104,8 +1104,8 @@
  {
   "pt": "Abordagem das capacidades",
   "termo": "Capabilities approach",
-  "def": "A theory of justice that assesses well-being by what each being is able to do and to be, that is, by its real opportunities to exercise the functions proper to its form of life.",
-  "com": "It was created by the economist Amartya Sen, starting with the lecture \"Equality of What?\" (1979), and extended to animals by the philosopher Martha Nussbaum in *Frontiers of Justice* (2006) and *Justice for Animals* (2023). It goes beyond pain: a circus bear that doesn't suffer, but lives caged, dressed up and performing tricks, is still deprived of foraging, exploring and living socially as a bear, and that is already a harm. It thus protects more than an accounting of pleasure and pain alone and fits with the idea of telos. Critics point to three problems: defining what flourishing means for each species can be used to justify whatever is natural, predation included; moving sentience out of the centre would open the door to plants and ecosystems, which Nussbaum avoids by requiring sentience; and lists of capabilities help little in settling conflicts of interest. See Telos, Animal welfare, Sentience and Utilitarianism.",
+  "def": "A theory of justice that assesses well-being by what each being is able to do and to be, that is, by their real opportunities to exercise the functions proper to their form of life.",
+  "com": "It was created by the economist Amartya Sen, starting with the lecture \"Equality of What?\" (1979), and extended to animals by the philosopher Martha Nussbaum in *Frontiers of Justice* (2006) and *Justice for Animals* (2023). It goes beyond pain: a circus bear who doesn't suffer, but lives caged, dressed up and performing tricks, is still deprived of foraging, exploring and living socially as a bear, and that is already a harm. It thus protects more than an accounting of pleasure and pain alone and fits with the idea of telos. Critics point to three problems: defining what flourishing means for each species can be used to justify whatever is natural, predation included; moving sentience out of the centre would open the door to plants and ecosystems, which Nussbaum avoids by requiring sentience; and lists of capabilities help little in settling conflicts of interest. See Telos, Animal welfare, Sentience and Utilitarianism.",
   "links": []
  },
  {
@@ -1119,7 +1119,7 @@
   "pt": "Autonomia de preferência",
   "termo": "Preference autonomy",
   "def": "The capacity to have preferences and to act to satisfy them, without needing to reflect on moral principles; a criterion proposed by Tom Regan as an alternative to Kantian autonomy.",
-  "com": "In *The Case for Animal Rights* (1983), Regan distinguished Kantian autonomy, which requires acting on rules one could will to be universal and which only adult humans would have, from preference autonomy, which many animals have: a dog choosing where to lie down or a pig searching for food acts on its own behalf. It is one of the traits that make someone a subject-of-a-life and, for Regan, grounds a right to respectful treatment, that is, never to be used merely as a means. Steven Wise and Evelyn Pluhar followed the same line in extending basic rights to animals on the basis of their capacity to act. The sentientist objection is that the criterion still leaves out sentient animals with simpler mental lives; the opposite objection, from Kantians and contractualists, is that preference is not autonomy in the moral sense. See Autonomy, Subjects-of-a-life, Moral agent and Moral patient.",
+  "com": "In *The Case for Animal Rights* (1983), Regan distinguished Kantian autonomy, which requires acting on rules one could will to be universal and which only adult humans would have, from preference autonomy, which many animals have: a dog choosing where to lie down or a pig searching for food acts on their own behalf. It is one of the traits that make someone a subject-of-a-life and, for Regan, grounds a right to respectful treatment, that is, never to be used merely as a means. Steven Wise and Evelyn Pluhar followed the same line in extending basic rights to animals on the basis of their capacity to act. The sentientist objection is that the criterion still leaves out sentient animals with simpler mental lives; the opposite objection, from Kantians and contractualists, is that preference is not autonomy in the moral sense. See Autonomy, Subjects-of-a-life, Moral agent and Moral patient.",
   "links": []
  },
  {
@@ -1189,7 +1189,7 @@
   "pt": "Capacidade de carga",
   "termo": "Carrying capacity",
   "def": "The maximum population size of a species that an environment can sustain over time, given the available resources, represented in models by the letter K.",
-  "com": "The concept appears in the logistic equation, proposed by the Belgian mathematician Pierre-François Verhulst in 1838, in which a population's growth slows as it approaches K. In wild animal ethics, the central point is that the number of offspring born is usually far greater than the carrying capacity, so that in a stable population the surplus dies, generally early. For this reason, providing more food without controlling births may only increase the number of animals that are born and die, which is why proposals such as contraception come up in this debate. Ecologists criticize the use of carrying capacity as a fixed number, since it varies with climate, with other species and over time. See Population dynamics, r and K reproductive strategies and Animal population control.",
+  "com": "The concept appears in the logistic equation, proposed by the Belgian mathematician Pierre-François Verhulst in 1838, in which a population's growth slows as it approaches K. In wild animal ethics, the central point is that the number of offspring born is usually far greater than the carrying capacity, so that in a stable population the surplus dies, generally early. For this reason, providing more food without controlling births may only increase the number of animals who are born and die, which is why proposals such as contraception come up in this debate. Ecologists criticize the use of carrying capacity as a fixed number, since it varies with climate, with other species and over time. See Population dynamics, r and K reproductive strategies and Animal population control.",
   "links": []
  },
  {
@@ -1350,7 +1350,7 @@
   "pt": "Valência",
   "termo": "Valence",
   "def": "The positive or negative character of an experience, that is, whether it is felt as good or bad by the one living it.",
-  "com": "The term comes from the psychology of emotion and is used in animal welfare science to speak of affective states without assuming emotions identical to human ones: pain, fear and hunger have negative valence, while pleasure, play and satiety have positive valence. For many authors, having valenced experiences is what distinguishes sentience from the mere capacity to detect harmful stimuli, nociception. In the debate about wild animals, it is discussed whether the intensity of valence depends on the number of neurons: Heather Browning and Walter Veit suggest that very small young animals might feel less, and Luciano Carlos Cunha (2022) answers with cases such as zebrafish larvae, which have about 100,000 neurons, against some 10 million in the adult, and still show signs of feeling pain. There is still no reliable method for comparing the intensity of experiences across species, the subject of studies on welfare ranges. See Sentience, Nociception, Negative experiences, Positive experiences and Welfare range.",
+  "com": "The term comes from the psychology of emotion and is used in animal welfare science to speak of affective states without assuming emotions identical to human ones: pain, fear and hunger have negative valence, while pleasure, play and satiety have positive valence. For many authors, having valenced experiences is what distinguishes sentience from the mere capacity to detect harmful stimuli, nociception. In the debate about wild animals, it is discussed whether the intensity of valence depends on the number of neurons: Heather Browning and Walter Veit suggest that very small young animals might feel less, and Luciano Carlos Cunha (2022) answers with cases such as zebrafish larvae, who have about 100,000 neurons, against some 10 million in the adult, and still show signs of feeling pain. There is still no reliable method for comparing the intensity of experiences across species, the subject of studies on welfare ranges. See Sentience, Nociception, Negative experiences, Positive experiences and Welfare range.",
   "links": []
  },
  {
@@ -1433,8 +1433,8 @@
  {
   "pt": "Ser consciente de si e ser meramente consciente",
   "termo": "Self-conscious and merely conscious beings",
-  "def": "Peter Singer's distinction between a being who is aware of itself as a distinct entity with a past and a future, whom he calls a person, and a being who feels pleasure and pain without that self-awareness.",
-  "com": "The criterion of personhood comes from John Locke, who defined a person as a thinking being able to consider itself as the same thing in different times and places, and Singer uses it to separate being a person from being a member of the human species: some animals would be persons, and some humans would not. For him, pain counts equally in both cases, but killing a person frustrates desires about the future and is therefore generally more serious, while a merely conscious being is open to the replaceability argument. In *Practical Ethics* (2nd ed., 1993), Singer is categorical only about the great apes, speaks of varying degrees of confidence for many mammals and treats fish as the clearest case of a merely conscious animal; about hens and ducks, he himself calls the assumption that they lack self-consciousness doubtful. Sentientists criticize the hierarchy between lives that the distinction creates, Tom Regan adopts the broader criterion of being a subject of a life, and disability scholars such as Eva Feder Kittay dispute that cognitive capacities should decide who has a full right to life. Studies of memory, planning and self-recognition in many species, still debated, make the line less certain than it seemed. See Animals as persons, Subjects-of-a-life, Animal consciousness and Replaceability (replaceability argument).",
+  "def": "Peter Singer's distinction between a being who is aware of themselves as a distinct entity with a past and a future, whom he calls a person, and a being who feels pleasure and pain without that self-awareness.",
+  "com": "The criterion of personhood comes from John Locke, who defined a person as a thinking being able to consider themselves as the same thing in different times and places, and Singer uses it to separate being a person from being a member of the human species: some animals would be persons, and some humans would not. For him, pain counts equally in both cases, but killing a person frustrates desires about the future and is therefore generally more serious, while a merely conscious being is open to the replaceability argument. In *Practical Ethics* (2nd ed., 1993), Singer is categorical only about the great apes, speaks of varying degrees of confidence for many mammals and treats fish as the clearest case of a merely conscious animal; about hens and ducks, he himself calls the assumption that they lack self-consciousness doubtful. Sentientists criticize the hierarchy between lives that the distinction creates, Tom Regan adopts the broader criterion of being a subject of a life, and disability scholars such as Eva Feder Kittay dispute that cognitive capacities should decide who has a full right to life. Studies of memory, planning and self-recognition in many species, still debated, make the line less certain than it seemed. See Animals as persons, Subjects-of-a-life, Animal consciousness and Replaceability (replaceability argument).",
   "links": []
  },
  {
@@ -1497,7 +1497,7 @@
   "pt": "Reverência pela vida",
   "termo": "Reverence for life",
   "def": "an ethical principle formulated by the Alsatian physician, theologian and musician Albert Schweitzer, according to which it is good to preserve and promote life and bad to destroy or harm it, whatever the living being.",
-  "com": "Schweitzer said the phrase, *Ehrfurcht vor dem Leben* in German, came to him in 1915 on a boat trip along the Ogooué river, in Gabon, where he ran a hospital at Lambaréné, and he developed it in *Kultur und Ethik* (1923); he received the 1952 Nobel Peace Prize. The idea comes close to animal ethics in refusing to let a being's value depend on its usefulness to humans. But the criterion is life, not sentience: a leaf or a flower counts, and Schweitzer himself admitted that living requires killing, without offering a clear method for deciding whom to sacrifice. Peter Singer, in *Practical Ethics* (2nd ed., 1993), notes that Schweitzer describes plant life with words such as longing, pleasure and dread, which only make sense for conscious beings, and that without consciousness there is no reason to respect a tree more than a stalactite. From a sentientist point of view, the question that separates the cases is what it means, for the being itself, to have an interest frustrated, and it only has an answer for those who feel. See Biocentrism, Biocentric egalitarianism, Deep ecology and Sentientism.",
+  "com": "Schweitzer said the phrase, *Ehrfurcht vor dem Leben* in German, came to him in 1915 on a boat trip along the Ogooué river, in Gabon, where he ran a hospital at Lambaréné, and he developed it in *Kultur und Ethik* (1923); he received the 1952 Nobel Peace Prize. The idea comes close to animal ethics in refusing to let a being's value depend on their usefulness to humans. But the criterion is life, not sentience: a leaf or a flower counts, and Schweitzer himself admitted that living requires killing, without offering a clear method for deciding whom to sacrifice. Peter Singer, in *Practical Ethics* (2nd ed., 1993), notes that Schweitzer describes plant life with words such as longing, pleasure and dread, which only make sense for conscious beings, and that without consciousness there is no reason to respect a tree more than a stalactite. From a sentientist point of view, the question that separates the cases is what it means, for that being, to have an interest frustrated, and it only has an answer for those who feel. See Biocentrism, Biocentric egalitarianism, Deep ecology and Sentientism.",
   "links": []
  },
  {
@@ -1524,15 +1524,15 @@
  {
   "pt": "Teste do espelho",
   "termo": "Mirror test",
-  "def": "a self-recognition test in which a mark is placed on an animal's body, at a spot it can only see in a mirror, to observe whether it uses the reflection to examine or touch the mark.",
-  "com": "It was created by the American psychologist Gordon Gallup Jr., who applied it to chimpanzees in a 1970 paper in *Science*. Besides the great apes, positive results have been reported in bottlenose dolphins (2001), an Asian elephant (2006), Eurasian magpies (2008) and the cleaner wrasse fish (2019), the last still disputed, including by Gallup. The test depends on vision and on the animal's interest in the mark, and may underestimate species that rely on smell: in 2017, Alexandra Horowitz proposed a scent-based version for dogs. Peter Singer, in *Practical Ethics* (2nd ed., 1993), uses reports of great apes in front of mirrors as evidence of self-consciousness, a criterion that for him makes death more serious. From a sentientist point of view, failing the test does not show that an animal does not feel, nor that it has no interest in going on living: what gives moral status is sentience, not visual self-recognition. See Self-conscious and merely conscious beings, Animal consciousness, Animal cognition and Animals as persons.",
+  "def": "a self-recognition test in which a mark is placed on an animal's body, at a spot they can only see in a mirror, to observe whether they use the reflection to examine or touch the mark.",
+  "com": "It was created by the American psychologist Gordon Gallup Jr., who applied it to chimpanzees in a 1970 paper in *Science*. Besides the great apes, positive results have been reported in bottlenose dolphins (2001), an Asian elephant (2006), Eurasian magpies (2008) and the cleaner wrasse fish (2019), the last still disputed, including by Gallup. The test depends on vision and on the animal's interest in the mark, and may underestimate species that rely on smell: in 2017, Alexandra Horowitz proposed a scent-based version for dogs. Peter Singer, in *Practical Ethics* (2nd ed., 1993), uses reports of great apes in front of mirrors as evidence of self-consciousness, a criterion that for him makes death more serious. From a sentientist point of view, failing the test does not show that an animal does not feel, nor that they have no interest in going on living: what gives moral status is sentience, not visual self-recognition. See Self-conscious and merely conscious beings, Animal consciousness, Animal cognition and Animals as persons.",
   "links": []
  },
  {
   "pt": "Benefício da dúvida",
   "termo": "Benefit of the doubt",
   "def": "a decision rule according to which, when there is real doubt about whether an avoidable act would seriously harm someone, one should act as if it would, rather than take the risk.",
-  "com": "In *Practical Ethics* (2nd ed., 1993), Peter Singer illustrates it with the hunters' rule: someone who sees something moving in the bushes and does not know whether it is game or another hunter does not shoot. He applied it to the doubt about which animals are self-conscious: since it is hard to know, and killing such a being would be serious, it should be given the benefit of the doubt, which, Singer says, is enough to condemn much of the killing of animals. The same logic applies to doubt about the sentience of fish, crustaceans and insects, and lies behind the precaution defended by Jonathan Birch in *The Edge of Sentience* (2024), for whom a realistic possibility of sentience already calls for proportionate measures. Critics say the rule, applied without limit, would paralyze action, since almost anything may affect some being of uncertain sentience; the usual answer is to weigh the probability and severity of the harm against the cost of avoiding it, which, in the case of food, is low. See Nociception, Sentience and Self-conscious and merely conscious beings.",
+  "com": "In *Practical Ethics* (2nd ed., 1993), Peter Singer illustrates it with the hunters' rule: someone who sees something moving in the bushes and does not know whether it is game or another hunter does not shoot. He applied it to the doubt about which animals are self-conscious: since it is hard to know, and killing such a being would be serious, they should be given the benefit of the doubt, which, Singer says, is enough to condemn much of the killing of animals. The same logic applies to doubt about the sentience of fish, crustaceans and insects, and lies behind the precaution defended by Jonathan Birch in *The Edge of Sentience* (2024), for whom a realistic possibility of sentience already calls for proportionate measures. Critics say the rule, applied without limit, would paralyze action, since almost anything may affect some being of uncertain sentience; the usual answer is to weigh the probability and severity of the harm against the cost of avoiding it, which, in the case of food, is low. See Nociception, Sentience and Self-conscious and merely conscious beings.",
   "links": []
  },
  {
@@ -1699,7 +1699,7 @@
  {
   "pt": "Não interferência (regra de)",
   "termo": "Noninterference (rule of)",
-  "def": "A duty not to intervene in the lives of wild organisms or in the functioning of ecosystems, proposed by the philosopher Paul W. Taylor in Respect for Nature (1986) as one of the four rules of respect for nature, alongside nonmaleficence, fidelity and restitutive justice. As the philosopher Sônia T. Felipe presents it, the rule asks us to let wild creatures live their lives in freedom, without capturing them or removing them from their environments, \"no matter how well we treat them\", with a single exception: aid aimed at returning the animal to its environment as soon as possible.",
+  "def": "A duty not to intervene in the lives of wild organisms or in the functioning of ecosystems, proposed by the philosopher Paul W. Taylor in Respect for Nature (1986) as one of the four rules of respect for nature, alongside nonmaleficence, fidelity and restitutive justice. As the philosopher Sônia T. Felipe presents it, the rule asks us to let wild creatures live their lives in freedom, without capturing them or removing them from their environments, \"no matter how well we treat them\", with a single exception: aid aimed at returning the animal to their environment as soon as possible.",
   "com": "Taylor is a biocentrist: he attributes inherent worth to every living organism, plants included, as a center of life pursuing its own good, and he acknowledged that none of the four rules is absolute. From the standpoint of sentience, the rule has two problems. The first is epistemological: it assumes that living freely, according to one's kind of life, means living well, when most wild animals belong to species that have many offspring, nearly all of whom die soon after birth, from hunger, cold, predation or disease; treating the absence of human interference as a synonym for well-being is an appeal to nature, and a plant's \"own good\" is no one's experience. The second is moral: the value of securing that freedom depends on what it brings to the one who lives it, and a freedom that hands the animal over to hunger doesn't protect their interests, so it can't prevail over helping them when the help is safe. The very exception the rule allows, and practices accepted by almost everyone, such as rescuing animals from fires and vaccinating against rabies, show that interfering for the animal's good doesn't disrespect them. Caution before intervening is legitimate, but it is a matter of knowledge and prudence, not a duty to let suffering happen. See the arguments \"Who are we to interfere with nature?\" and \"Meddling with nature is wrong; we could make everything worse\".",
   "links": []
  },
@@ -1846,7 +1846,7 @@
  {
   "pt": "Consciência fenomenal",
   "termo": "Phenomenal consciousness",
-  "def": "The aspect of consciousness that consists in having experiences: there being something it is like to be that being, from its own point of view.",
+  "def": "The aspect of consciousness that consists in having experiences: there being something it is like to be that being, from their own point of view.",
   "com": "The term was popularized by the philosopher Ned Block (1995), who distinguished it from access consciousness, the information available for reasoning and acting. It is the minimal form of consciousness that sentience presupposes: to feel pain, there has to be someone who feels it. It does not require self-awareness, language or abstract thought. See Consciousness, Subjective experience, Sentience and Self-awareness.",
   "links": []
  },
@@ -1854,7 +1854,7 @@
   "pt": "Autoconsciência",
   "termo": "Self-awareness",
   "def": "The capacity to perceive oneself as an individual distinct from others and from the environment, with some notion of self.",
-  "com": "It is often studied with the mirror test, in which chimpanzees, dolphins, some Asian elephants and magpies have shown signs of recognizing themselves; the test is criticized for favoring animals that rely heavily on sight. Self-awareness is not necessary to feel: a young baby does not recognize itself in a mirror and feels pain. Demanding it to recognize sentience is switching criteria. See Phenomenal consciousness, Reflective consciousness, Mirror test and Sentience.",
+  "com": "It is often studied with the mirror test, in which chimpanzees, dolphins, some Asian elephants and magpies have shown signs of recognizing themselves; the test is criticized for favoring animals who rely heavily on sight. Self-awareness is not necessary to feel: a young baby does not recognize itself in a mirror and feels pain. Demanding it to recognize sentience is switching criteria. See Phenomenal consciousness, Reflective consciousness, Mirror test and Sentience.",
   "links": []
  },
  {
@@ -1868,7 +1868,7 @@
   "pt": "Abstração",
   "termo": "Abstraction",
   "def": "The capacity to form general concepts and reason about what is not present, such as numbers, rules or the future.",
-  "com": "It is one of the capacities most often cited to separate humans from other animals, although several animals show forms of it, such as bees that learn the concepts of \"same\" and \"different\" (Giurfa and colleagues, 2001). But thinking abstractly is not a condition for suffering: pain does not depend on concepts. Using abstraction as a criterion for moral consideration would leave out babies and some people with cognitive disabilities, the problem of marginal cases. See Self-awareness, Sentience and Marginal cases.",
+  "com": "It is one of the capacities most often cited to separate humans from other animals, although several animals show forms of it, such as bees who learn the concepts of \"same\" and \"different\" (Giurfa and colleagues, 2001). But thinking abstractly is not a condition for suffering: pain does not depend on concepts. Using abstraction as a criterion for moral consideration would leave out babies and some people with cognitive disabilities, the problem of marginal cases. See Self-awareness, Sentience and Marginal cases.",
   "links": []
  },
  {

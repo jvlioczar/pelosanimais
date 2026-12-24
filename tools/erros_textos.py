@@ -216,7 +216,7 @@ VIE = {
  'Categorização funcional': (
   'Atribuir capacidades e valor a um animal conforme o uso que fazemos dele: animais classificados como "de comida" recebem menos mente e menos consideração do que os "de companhia", mesmo quando são parecidos.',
   'Ver o mesmo móvel como valioso na sala e como lixo na calçada, só pela categoria em que foi posto.',
-  'Attributing abilities and value to an animal according to the use we make of it: animals classified as "food" are credited with less mind and less consideration than "companion" animals, even when they are similar.',
+  'Attributing abilities and value to an animal according to the use we make of them: animals classified as "food" are credited with less mind and less consideration than "companion" animals, even when they are similar.',
   'Seeing the same piece of furniture as valuable in the living room and as trash on the curb, just because of the category it was put in.'),
  'Viés de grupo (ingroup)': (
   'Favorecer quem faz parte do nosso grupo e desvalorizar quem está fora dele, seja o grupo uma família, um time, um país ou uma espécie.',
@@ -276,7 +276,7 @@ VIE = {
  'Negação de mente': (
   'Atribuir menos mente, menos inteligência e menos capacidade de sofrer aos seres que usamos ou comemos. A crença costuma seguir o hábito: quanto mais se come um animal, menos mente se reconhece nele.',
   'Achar que o garçom não se importa de ser maltratado porque "é só o trabalho dele".',
-  'Attributing less mind, less intelligence and less capacity to suffer to the beings we use or eat. The belief tends to follow the habit: the more an animal is eaten, the less mind is recognized in it.',
+  'Attributing less mind, less intelligence and less capacity to suffer to the beings we use or eat. The belief tends to follow the habit: the more an animal is eaten, the less mind is recognized in them.',
   'Assuming the waiter does not mind being mistreated because "it is just their job".'),
  'Depreciação de quem faz o bem': (
   'Desvalorizar ou ridicularizar quem age de modo mais ético, porque o exemplo dessa pessoa faz os outros se sentirem julgados, mesmo quando ela não julga ninguém.',
@@ -446,22 +446,22 @@ VIE = {
  'Lacuna de empatia': (
   'Sentir menos empatia por um ser quanto mais diferente ele é de nós, ou quanto mais distante na evolução, mesmo quando ele pode sofrer.',
   'Comover-se mais com um vizinho doente do que com milhares de doentes num país distante.',
-  'Feeling less empathy for a being the more different it is from us, or the more distant in evolution, even when it can suffer.',
+  'Feeling less empathy for a being the more different they are from us, or the more distant in evolution, even when they can suffer.',
   'Being more moved by a sick neighbor than by thousands of sick people in a distant country.'),
  'Tamanhismo': (
   'Dar menos importância a um ser por ele ser pequeno, como se o tamanho do corpo medisse o tamanho do que ele pode sofrer.',
   'Achar que a dor de uma criança importa menos do que a de um adulto porque ela é menor.',
-  'Giving less importance to a being because it is small, as if body size measured how much it can suffer.',
+  'Giving less importance to a being because they are small, as if body size measured how much they can suffer.',
   'Thinking a child\'s pain matters less than an adult\'s because the child is smaller.'),
  'Inteligentismo': (
   'Dar menos importância a um ser por considerá-lo pouco inteligente, como se a inteligência medisse a capacidade de sofrer ou o direito de não ser prejudicado.',
   'Achar que tudo bem enganar alguém porque ele "não é muito esperto".',
-  'Giving less importance to a being because it is considered not very intelligent, as if intelligence measured the capacity to suffer or the claim not to be harmed.',
+  'Giving less importance to a being because they are considered not very intelligent, as if intelligence measured the capacity to suffer or the claim not to be harmed.',
   'Thinking it is fine to cheat someone because they are "not very bright".'),
  'Substratismo': (
   'Dar menos importância a um ser por causa do material de que ele é feito, como silício em vez de carbono, antes de examinar se ele pode ter experiências.',
   'Achar que uma carta não diz nada só porque foi escrita a máquina, e não à mão.',
-  'Giving less importance to a being because of the material it is made of, such as silicon rather than carbon, before examining whether it can have experiences.',
+  'Giving less importance to a being because of the material they are made of, such as silicon rather than carbon, before examining whether they can have experiences.',
   'Thinking a letter says nothing just because it was typed rather than handwritten.'),
  'Viés de proporção': (
   'Julgar uma ajuda pela fração do problema que ela resolve, e não pelo número de indivíduos que ela alcança. Salvar mil parece pouco quando o problema tem um milhão, embora sejam mil vidas.',

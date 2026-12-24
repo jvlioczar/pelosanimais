@@ -510,7 +510,7 @@ A possibilidade de mentes artificiais é chamada de ficção | The possibility o
 A proposta tecnológica é ridicularizada | The technological proposal is ridiculed
 A prioridade do presente vira prioridade humana | The priority of the present becomes a human priority
 A escala do futuro parece tornar inútil qualquer ação | The scale of the future seems to make any action useless
-Respondida a dor, alega-se que o animal nem sabe que vai morrer | Once pain is answered, the claim is that the animal doesn't even know it will die
+Respondida a dor, alega-se que o animal nem sabe que vai morrer | Once pain is answered, the claim is that the animal doesn't even know they will die
 Sem razão, não haveria noção de futuro | Without reason, there would be no sense of the future
 Quando o teste humano aparece, apela-se ao potencial | When the human test appears, potential is invoked
 A antecipação vira medida de quanto se sofre | Anticipation becomes the measure of how much one suffers
@@ -530,9 +530,9 @@ Do estereótipo passa-se ao ataque pessoal | From the stereotype it moves to per
 O grupo é tratado como seita | The group is treated as a cult
 O hippie vira radical | The hippie becomes a radical
 A imagem de contracultura serve para negar a base científica | The countercultural image is used to deny the scientific basis
-De outro caso sem demanda passa-se ao animal que morreu sozinho | From another case without demand it moves to the animal that died on its own
+De outro caso sem demanda passa-se ao animal que morreu sozinho | From another case without demand it moves to the animal who died on their own
 Outro hipotético para testar o vegano | Another hypothetical to test the vegan
-Do animal morto naturalmente passa-se ao do mercado | From the animal that died naturally it moves to the one in the store
+Do animal morto naturalmente passa-se ao do mercado | From the animal who died naturally it moves to the one in the store
 A recusa é tratada como frescura ou desejo escondido | The refusal is treated as fussiness or hidden desire
 A recusa é tratada como pureza religiosa | The refusal is treated as religious purity
 Busca outro caso em que ninguém foi morto para ser comido | Looks for another case in which no one was killed to be eaten

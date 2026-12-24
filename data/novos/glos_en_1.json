@@ -23,7 +23,7 @@
 {
 "i": 3,
 "termo": "Premature slaughter",
-"def": "The killing of an animal before it reaches maturity or full productive age, common in some production chains (e.g. male calves in the dairy industry).",
+"def": "The killing of an animal before they reach maturity or full productive age, common in some production chains (e.g. male calves in the dairy industry).",
 "com": "The name suggests there is a normal age of slaughter, but in livestock farming almost all animals are already killed very young compared with how long they could live: broiler chickens at about six weeks, pigs at five to six months and dairy cows at four to five years, in a species that can live 15 to 20 years. The cases called premature are those in which the animal never even acquires commercial value, such as male calves of dairy breeds, killed at days or weeks of age, and male chicks of laying strains, killed on their first day. See Veal, Dairy industry and Hatchery.",
 "pt": "Abate prematuro"
 },
@@ -52,13 +52,13 @@
 "i": 7,
 "termo": "Animal training",
 "def": "The process of training an animal to perform specific behaviors through conditioning; coercive methods are debated ethically.",
-"com": "Methods range from rewards, such as food and play, to punishment, such as leash jerks and shock or prong collars. A study by Ana Catarina Vieira de Castro and colleagues, published in 2020, observed dogs at training schools in Portugal and associated aversive methods with more signs of stress and more pessimistic responses, and several veterinary bodies recommend reward-based training. In circuses, rodeos and other shows, training serves behaviours the animal would not perform on its own, and the criticism goes beyond the method: it questions the use itself. See Animal entertainment and Rodeo.",
+"com": "Methods range from rewards, such as food and play, to punishment, such as leash jerks and shock or prong collars. A study by Ana Catarina Vieira de Castro and colleagues, published in 2020, observed dogs at training schools in Portugal and associated aversive methods with more signs of stress and more pessimistic responses, and several veterinary bodies recommend reward-based training. In circuses, rodeos and other shows, training serves behaviours the animal would not perform on their own, and the criticism goes beyond the method: it questions the use itself. See Animal entertainment and Rodeo.",
 "pt": "Adestramento"
 },
 {
 "i": 8,
 "termo": "Adoption",
-"def": "The act of taking on the responsible, permanent care of an animal, usually a rescued or abandoned one, instead of buying it.",
+"def": "The act of taking on the responsible, permanent care of an animal, usually a rescued or abandoned one, instead of buying them.",
 "com": "The slogan \"adopt, don't shop\" rests on the idea that each purchase encourages commercial breeding, while shelters and rescuers have animals waiting for a home. Adoption solves one animal's situation, but not the cause of abandonment; for that reason it usually comes with neutering and responsible-care campaigns. See Rescue, Animal rescuers (Brazil's \"protetores de animais\") and Castration.",
 "pt": "Adoção"
 },
@@ -93,7 +93,7 @@
 {
 "i": 13,
 "termo": "Moral agent",
-"def": "A being capable of acting morally and of being held responsible for its choices (usually adult humans).",
+"def": "A being capable of acting morally and of being held responsible for their choices (usually adult humans).",
 "com": "Restricting moral agency to humans does not imply that only humans deserve moral consideration: agency and moral patient status are distinct categories. Animals do not need to be agents for their interests to be taken into account.",
 "pt": "Agente moral"
 },
@@ -219,7 +219,7 @@
 {
 "i": 31,
 "termo": "Downed animal",
-"def": "An animal that cannot stand up or move because of illness, exhaustion or injury, usually during transport or confinement; a situation associated with serious welfare violations.",
+"def": "An animal who cannot stand up or move because of illness, exhaustion or injury, usually during transport or confinement; a situation associated with serious welfare violations.",
 "com": "The industry term is \"downer\". Because they are hard to move, downed animals may be dragged, pushed or moved with electric shocks to slaughter. In the United States, a 2008 Humane Society video recorded at a California slaughterhouse showed workers using forklifts, water hoses and shocks to force downed cattle to stand, which led to the largest meat recall in the country up to then, about 143 million pounds. In 2009 the US Department of Agriculture banned the slaughter of downed cattle for food, but the rule does not cover pigs and other species. See Live animal transport and Slaughter.",
 "pt": "Animal caído"
 },
@@ -234,14 +234,14 @@
 "i": 33,
 "termo": "Meat animal",
 "def": "An animal raised specifically for slaughter and meat consumption.",
-"com": "The expression defines the animal by its function for humans, as if being eaten were one of its traits. Meat strains were selected to grow fast: a broiler chicken reaches slaughter weight in about six weeks, and rapid growth is associated with leg and heart problems. See Farmed animal, Speciesist term and Artificial selection.",
+"com": "The expression defines the animal by their function for humans, as if being eaten were one of their traits. Meat strains were selected to grow fast: a broiler chicken reaches slaughter weight in about six weeks, and rapid growth is associated with leg and heart problems. See Farmed animal, Speciesist term and Artificial selection.",
 "pt": "Animal de corte"
 },
 {
 "i": 34,
 "termo": "Farmed animal",
 "def": "An animal raised to generate products (meat, milk, eggs, wool) for human consumption or trade.",
-"com": "The expression treats the animal's body as a machine that generates products and hides that, in the case of meat, the product is the dead animal itself. It is used in laws and technical standards worldwide, including Brazil, and so appears even in texts on animal welfare. Some people prefer \"animal raised for consumption\" or \"exploited animal\", which make clear who benefits. See Meat animal, Speciesist term and Objectification.",
+"com": "The expression treats the animal's body as a machine that generates products and hides that, in the case of meat, the product is the dead animal. It is used in laws and technical standards worldwide, including Brazil, and so appears even in texts on animal welfare. Some people prefer \"animal raised for consumption\" or \"exploited animal\", which make clear who benefits. See Meat animal, Speciesist term and Objectification.",
 "pt": "Animal de produção"
 },
 {
@@ -254,7 +254,7 @@
 {
 "i": 36,
 "termo": "Nonhuman animal",
-"def": "Any animal that is not of the human species, such as mammals, birds, fish, reptiles, amphibians and invertebrates.",
+"def": "Any animal who is not of the human species, such as mammals, birds, fish, reptiles, amphibians and invertebrates.",
 "com": "The expression reminds us that human beings are animals too and avoids the opposition \"humans and animals\", which suggests a greater separation than biology shows and usually comes with the moral exclusion of other animals. It is also written \"non-human animal\". In everyday writing, \"animals\" or \"other animals\" also work, as long as it is clear who is meant. See Animal, Speciesism and Anthropocentrism.",
 "pt": "Animal não humano"
 },
@@ -283,7 +283,7 @@
 "i": 40,
 "termo": "Anti-veganism",
 "def": "The set of positions, discourses, campaigns and measures that oppose veganism, as a philosophy or as a practice.",
-"com": "It ranges from jokes and stereotypes to industry campaigns and rules that hinder vegan products, such as the 2017 ruling of the Court of Justice of the European Union that reserved names like \"milk\" and \"cheese\" for animal products. The most common anti-vegan arguments are nutritional, cultural and economic. The nutritional ones have lost ground: bodies such as the US Academy of Nutrition and Dietetics consider well-planned vegan diets appropriate at all stages of life, though some call for more caution in childhood. See Anti-vegan, Non-vegan and Carnism.",
+"com": "It ranges from jokes and stereotypes to industry campaigns and rules that hinder vegan products, such as the 2017 ruling of the Court of Justice of the European Union that reserved names like \"milk\" and \"cheese\" for animal products. The most common anti-vegan arguments are nutritional, cultural and economic. The nutritional ones have lost ground: bodies such as the US Academy of Nutrition and Dietetics consider that well-planned vegan diets can be adequate for adults, though some call for more caution in childhood. See Anti-vegan, Non-vegan and Carnism.",
 "pt": "Antiveganismo"
 },
 {
@@ -464,7 +464,7 @@
 {
 "i": 66,
 "termo": "Banderillas",
-"def": "Barbed sticks stuck into the bull during a bullfight to provoke and weaken it, causing wounds and intense suffering.",
+"def": "Barbed sticks stuck into the bull during a bullfight to provoke and weaken him, causing wounds and intense suffering.",
 "com": "",
 "pt": "Bandarilhas"
 },
@@ -541,7 +541,7 @@
 {
 "i": 77,
 "termo": "Muzzle",
-"def": "A device that wraps an animal's snout to restrict its ability to bite or open its mouth.",
+"def": "A device that wraps an animal's snout to restrict their ability to bite or open their mouth.",
 "com": "",
 "pt": "Buçal"
 },
@@ -563,7 +563,7 @@
 "i": 80,
 "termo": "Hunting",
 "def": "The killing of wild animals, for subsistence, population control or sport.",
-"com": "In Brazil, the 1967 Wildlife Protection Law generally prohibits hunting wild animals, with exceptions such as the control of wild boar, an invasive alien species; in countries such as the United States and much of Europe, recreational hunting is legal and regulated. The population-control justification is disputed, because overpopulation often results from human actions, such as the removal of predators, and non-lethal methods such as contraception are in use. Hunting also wounds animals that escape and die later. From a sentientist point of view, subsistence hunting, where there is no alternative, is treated differently from hunting for leisure. See Sport hunting, Subsistence and Animal population control.",
+"com": "In Brazil, the 1967 Wildlife Protection Law generally prohibits hunting wild animals, with exceptions such as the control of wild boar, an invasive alien species; in countries such as the United States and much of Europe, recreational hunting is legal and regulated. The population-control justification is disputed, because overpopulation often results from human actions, such as the removal of predators, and non-lethal methods such as contraception are in use. Hunting also wounds animals who escape and die later. From a sentientist point of view, subsistence hunting, where there is no alternative, is treated differently from hunting for leisure. See Sport hunting, Subsistence and Animal population control.",
 "pt": "Caça"
 },
 {

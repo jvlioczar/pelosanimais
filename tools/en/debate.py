@@ -64,7 +64,7 @@ OP = {
   fe='Shows the morally relevant difference between the lion and us: choice and understanding.',
   m='If the lion is your example, remember that lions also kill the cubs of other males and take the females by force. Will you copy that too? Anyone who uses nature as a guide has to accept the whole package, not just the menu.',
   me="The point is valid as backup, but on its own it sounds like a taunt and doesn't explain why we differ from the lion.",
-  r="You're not a lion; stop acting like a predator. A lion chases down its food on the savanna; you pick up a tray at the store and ask for it well done. That comparison only works for people who want to feel like the king of the jungle.",
+  r="You're not a lion; stop acting like a predator. A lion chases down their food on the savanna; you pick up a tray at the store and ask for it well done. That comparison only works for people who want to feel like the king of the jungle.",
   re='Ridicules instead of arguing, and the person still doesn\'t see which difference matters.'),
  'H2': dict(
   f="It's true that farming kills animals. But animal farming needs far more cropland, because the animals eat feed, and huge pastures. Eating plants directly uses less land and tends to cause fewer deaths.",
@@ -88,8 +88,8 @@ OP = {
   r="\"Personal choice\" is exactly what a murderer would say too: the victim was his and it was nobody else's business. Deep down the logic is the same, and the only difference between the two of you is that your victim can't call the police.",
   re='Compares the person to a murderer. Even if the logic has a point, they will only hear the insult.'),
  'B1': dict(
-  f='"Humane" describes the way of killing, not a reason to kill. Even without pain, a young animal loses the life ahead of it. And in practice it often fails: birds are shackled while conscious, and pigs are stunned with a gas they try to avoid.',
-  fe='Separates how the animal dies from the fact that it dies, and adds that even the method is not what people imagine.',
+  f='"Humane" describes the way of killing, not a reason to kill. Even without pain, a young animal loses the life ahead of them. And in practice it often fails: birds are shackled while conscious, and pigs are stunned with a gas they try to avoid.',
+  fe='Separates how the animal dies from the fact that they die, and adds that even the method is not what people imagine.',
   m='Humane slaughter only exists on paper. In practice, every animal is killed fully conscious, with no stunning at all, because the line moves too fast and nobody inspects it. The label is only there to reassure the consumer, and the industry knows it.',
   me='It\'s an exaggeration: stunning is the legal rule in many countries, even though it fails and has exceptions. Anyone who knows the subject takes the sentence apart and ignores the rest.',
   r="Humane would be killing you the same way. Would you accept that? A blow to the head, a cut to the throat, all quick and done with great respect. If the idea bothers you, maybe the problem was never the method, but you haven't wanted to see it yet.",
@@ -102,7 +102,7 @@ OP = {
   r="If everyone thought like that, the world would be doomed: nobody would vote, nobody would save water, nobody would do anything. How selfish. That reasoning is typical of people who only lift a finger when they're sure they'll get the credit for the result.",
   re="A moralizing appeal that doesn't address the real doubt about the effect of one purchase."),
  'A15': dict(
-  f="The question isn't whether a being can reason, but whether it can suffer. A pig's pain doesn't hurt less because it can't solve equations. If reason were the criterion, babies and people with profound intellectual disabilities could be used, and no one accepts that.",
+  f="The question isn't whether a being can reason, but whether they can suffer. A pig's pain doesn't hurt less because they can't solve equations. If reason were the criterion, babies and people with profound intellectual disabilities could be used, and no one accepts that.",
   fe="Replaces the wrong criterion with the relevant one and shows the reason criterion would exclude humans we all protect. Tip: faced with \"animals don't have X like humans\", ask \"which humans?\". Newborns, adults and people with dementia have very different mental lives.",
   m="Science has already shown that animals are as intelligent as we are. Pigs are smarter than three-year-olds, octopuses solve puzzles and crows use tools. If they reason the way we do, the difference you're pointing to simply doesn't exist.",
   me='There are comparisons on specific tasks, but generalizing overstates them. And it accepts the idea that intelligence decides who counts.',
@@ -134,7 +134,7 @@ OP = {
   fe='Acknowledges the improvement and shows what does not change: the death, and the fact that this meat is a minority.',
   m="It's true that the label looks nice, but free-range is all a lie, just marketing: the \"happy\" hen on the carton lives in the same crowded shed as the others, and they all suffer the same. The only difference is the price.",
   me='Labels exaggerate, but saying there is no difference at all is false, and anyone who has seen a better farm stops listening.',
-  r='Happy right up until the knife, right? It must be a huge comfort to the animal to know it got to scratch around the yard first. But if paying more helps you sleep at night, go on believing in the smiling hen on the carton.',
+  r='Happy right up until the knife, right? It must be a huge comfort to the animal to know they got to scratch around the yard first. But if paying more helps you sleep at night, go on believing in the smiling hen on the carton.',
   re='The sarcasm has a point, but on its own it sounds like a taunt, without explaining the argument.'),
  'K4': dict(
   f="The industry is responsible, and changing laws and subsidies matters. But it produces because people buy. You can do both: push for system change and change what you buy.",
@@ -148,7 +148,7 @@ OP = {
   fe='Shows that a good life increases the loss and tests the principle with a case the person rejects.',
   m='No farmed animal has a good life: they are all tortured from birth to death, without exception. That story about well-treated animals on the family farm is just advertising, and anyone who believes it has never seen a farm up close.',
   me='Overgeneralizes: some farms are worse than others. The person thinks of the farm they know and dismisses everything you say.',
-  r='A good life until they were murdered. Lovely. By that logic you can raise anyone with affection and then collect the bill with a knife. The animal must be so grateful; too bad nobody asked its opinion before dinner.',
+  r='A good life until they were murdered. Lovely. By that logic you can raise anyone with affection and then collect the bill with a knife. The animal must be so grateful; too bad nobody asked their opinion before dinner.',
   re='Irony that explains nothing and sounds contemptuous.'),
  'C4': dict(
   f="Even if meat helped our ancestors, that doesn't tell us what to do today: they also lived without medicine. And the claim itself is debated, with cooking and other foods also seen as important.",
@@ -221,7 +221,7 @@ OP = {
   r="That's a manipulative question; I won't answer it. You set up an absurd scenario just to corner me and then go around saying vegans hate people. Save that trick for someone who falls for it, and let me know when you want a real conversation.",
   re='Refusing to answer looks like dodging. The question has a good answer.'),
  'F4': dict(
-  f="A lion has no alternative and isn't morally answerable for what it does; we have one, and we are. And suffering in nature is no reason to cause more. Wild animal suffering is a serious question, and some people study how to reduce it without causing more harm.",
+  f="A lion has no alternative and isn't morally answerable for what they do; we have one, and we are. And suffering in nature is no reason to cause more. Wild animal suffering is a serious question, and some people study how to reduce it without causing more harm.",
   fe='Shows the moral difference between the lion and us, and takes the question seriously without accepting the conclusion.',
   m="It's a serious question, and the consistent answer is yes: we should get rid of all predators. If suffering is bad, it doesn't matter who causes it, so the right thing would be to phase out lions, wolves and hawks and leave only herbivores.",
   me='Such an intervention could cause more suffering, and the sentence sounds absurd. The topic calls for caution.',
@@ -265,9 +265,9 @@ OP = {
  'J8': dict(
   f="Eating less meat is good and deserves credit: fewer animals die. But if killing without need is wrong, doing it less often is less wrong, not right. Cutting back is a great path, as long as it doesn't become the destination.",
   fe='Values the step and shows it does not answer the moral question.',
-  m='A little meat is still meat, and it changes nothing. To the animal that died, it makes no difference whether you eat it every day or only on Sundays. Cutting back is just a way to feel good without really changing, and I see no reason to praise it.',
+  m='A little meat is still meat, and it changes nothing. To the animal who died, it makes no difference whether you eat it every day or only on Sundays. Cutting back is just a way to feel good without really changing, and I see no reason to praise it.',
   me="It does change something: fewer animals die. Dismissing the reduction discourages people who are on the way.",
-  r='A part-time killer, then. Congratulations on only killing now and then. It must be a great comfort to the animal to know it was picked for your one barbecue of the month and not for some ordinary Tuesday lunch.',
+  r='A part-time killer, then. Congratulations on only killing now and then. It must be a great comfort to the animal to know they were picked for your one barbecue of the month and not for some ordinary Tuesday lunch.',
   re="An insult that throws away the person's progress."),
  'K2': dict(
   f="The animal on the shelf is already dead, but buying it tells the store to restock, and restocking is the next death. The market counts what was sold and orders more.",
@@ -300,7 +300,7 @@ OP.update({
   fe='Uses the scientific consensus and also answers the softer version of the argument. Tip: ask "which animals?". The evidence on mammals, fish and insects differs, and the conversation improves once it is clear which ones are meant.',
   m="Animals feel exactly like we do, with no difference at all: a chicken's pain is identical to a person's, and every serious scientist agrees. Anyone who says otherwise simply never studied the subject. Serious science has no doubt about it.",
   me="Overstates: science doesn't say the experience is identical, and defending animals doesn't need it.",
-  r="So if I kick your dog it feels nothing? I'll pretend I didn't hear that. Anyone who thinks animals are machines isn't fit to be in this conversation. Serious science has no doubt about this whatsoever.",
+  r="So if I kick your dog they feel nothing? I'll pretend I didn't hear that. Anyone who thinks animals are machines isn't fit to be in this conversation. Serious science has no doubt about this whatsoever.",
   re='Attack and sarcasm instead of the evidence, which exists and is strong.'),
  'A2': dict(
   f='Fish have pain receptors similar to ours, change their behavior for hours after an injury and respond to painkillers. After reviewing more than 300 studies, the United Kingdom recognized octopuses, lobsters and crabs as sentient.',
@@ -310,7 +310,7 @@ OP.update({
   r="Funny how fish eaters always turn into marine biologists when they need an excuse. If you think fish feel nothing, try hooking your own mouth. I doubt you'd still think fish feel nothing.",
   re='An aggressive taunt that pushes people away instead of explaining.'),
  'A6': dict(
-  f="Sometimes humans suffer more, because we anticipate and remember. But often it's the other way round: the animal doesn't understand what is happening and can't console itself. And even if we suffered more, that wouldn't license making another being suffer for a taste.",
+  f="Sometimes humans suffer more, because we anticipate and remember. But often it's the other way round: the animal doesn't understand what is happening and can't console themselves. And even if we suffered more, that wouldn't license making another being suffer for a taste.",
   fe="Grants what is true and shows the conclusion doesn't follow.",
   m="No, animals always suffer much more than humans. They feel everything more intensely because they live in the present, so their suffering should count more than any person's. That's what science shows.",
   me='Swaps one generalization for another, equally baseless.',
@@ -445,16 +445,16 @@ OP.update({
  'F5': dict(
   f="Killing insects by accident while driving is different from paying to have an animal raised and killed. One is accidental and hard to avoid; the other is intentional and easy to avoid. Nobody asks you to avoid every possible harm, only the avoidable ones.",
   fe='Separates accidental from intentional and avoidable from unavoidable.',
-  m="Insects don't feel anything, so there's no problem at all in killing them while driving. That's completely different from eating a real animal that feels pain. Comparing the two is absurd and dishonest, and doesn't deserve an answer.",
+  m="Insects don't feel anything, so there's no problem at all in killing them while driving. That's completely different from eating a real animal who feels pain. Comparing the two is absurd and dishonest, and doesn't deserve an answer.",
   me="States a certainty science doesn't have about insects.",
   r="Then let's all stop driving, walking and breathing, because something always dies. That argument is just an excuse not to change anything. Nobody really takes that question seriously, not even the person asking.",
   re='Ridicules the question instead of answering.'),
  'F6': dict(
-  f="Protecting yourself from a dengue mosquito or stopping rats from contaminating food is defense against a real threat. Raising an animal to eat isn't: it threatens nobody. And the ideal is prevention: screens, sealing, removing breeding sites.",
+  f="Protecting yourself from a dengue mosquito or stopping rats from contaminating food is defense against a real threat. Raising an animal to eat isn't: they threaten nobody. And the ideal is prevention: screens, sealing, removing breeding sites.",
   fe='Distinguishes defense from exploitation and shows harm can be reduced.',
   m="I never kill a single mosquito or rat, I'm a real vegan. Anyone who kills any creature, even at home, can't call themselves vegan. That's what consistency is: never killing anything, in any situation, not even in self-defense.",
   me='Creates a purity rule veganism doesn\'t have.',
-  r="Was the pig that became bacon attacking you? Were you defending yourself from it? No? Then don't compare the two. What a forced comparison. You don't even believe it yourself. Nobody falls for that, not even you.",
+  r="Was the pig who became bacon attacking you? Were you defending yourself from them? No? Then don't compare the two. What a forced comparison. You don't even believe it yourself. Nobody falls for that, not even you.",
   re='The idea is good, but the tone mocks.'),
  'F7': dict(
   f="You may be right about oysters and mussels: their nervous system is very simple. But in saying so, you accept that what matters is whether the animal feels. And that criterion condemns eating fish, octopuses, chickens and pigs, who do feel.",
