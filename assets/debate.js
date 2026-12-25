@@ -24,6 +24,9 @@
 
   var proximo = null, J;
 
+  // O botão clicado some a cada passo; o foco segue para o passo seguinte, para quem usa teclado ou leitor de tela.
+  function foca(x) { if (x.tagName !== 'BUTTON') x.tabIndex = -1; x.focus({ preventScroll: true }); }
+
   function preparaProximo() {
     var p = novoDe(D.pessoas.map(function (x, i) { return i; }), 'deb-pessoas');
     var a = novoDe(D.aberturas, 'deb-aberturas');
@@ -41,7 +44,8 @@
   function rodada() {
     var c = J.atual, n = D.n[c], i = J.usados.length;
     J.usados.push(c);
-    document.getElementById('deb-cont').textContent = 'Rodada ' + (i + 1) + ' de ' + J.total;
+    var conta = 'Rodada ' + (i + 1) + ' de ' + J.total;
+    document.getElementById('deb-cont').textContent = conta;
     var liga = /\bmas\b/.test(n.f) ? sorteia(['Olha, ', 'Sinceramente? ', 'Hmm. ']) : sorteia(/^(E|And) /.test(n.f) ? LIGA.filter(function (x) { return !/ (E|And) $/.test(x); }) : LIGA);  // evita "Hmm. E e os insetos..."
     var fala = i === 0 ? n.f : liga + minuscula(n.f);
     var log = document.getElementById('deb-log');
@@ -53,7 +57,9 @@
       return '<button type="button" class="deb-op" data-t="' + t + '">' + esc(n.o[t][0]) + '</button>';
     }).join('') + '</div>';
     var bloco = document.createElement('div'); bloco.className = 'deb-rodada'; bloco.innerHTML = h; log.appendChild(bloco);
+    bloco.setAttribute('role', 'group'); bloco.setAttribute('aria-label', conta);
     bloco.querySelectorAll('.deb-op').forEach(function (b) { b.addEventListener('click', function () { escolhe(bloco, c, b.getAttribute('data-t')); }); });
+    foca(bloco);
     bloco.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
@@ -67,7 +73,7 @@
     var fim = J.usados.length >= J.total;
     var seguir = document.createElement('button');
     seguir.type = 'button'; seguir.className = 'btn deb-seguir'; seguir.textContent = fim ? 'Ver o resultado' : 'Continuar a conversa';
-    bloco.appendChild(seguir);
+    bloco.appendChild(seguir); foca(seguir);
     seguir.addEventListener('click', function () { seguir.remove(); if (fim) resultado(); else avanca(c); });
   }
 
@@ -101,6 +107,7 @@
       '<div class="deb-prox"><p class="ti">Próximo debate</p><p><b>' + esc(px[0]) + '</b>, ' + esc(px[1]) + ', vai começar com: "' + esc(pa.f) + '"</p>' +
       '<button type="button" class="btn" id="deb-de-novo">Começar o próximo debate</button> <a class="btn alt" href="raciocinio.html">Ver o raciocínio antivegano</a></div>';
     document.getElementById('deb-log').appendChild(r);
+    foca(r);
     r.scrollIntoView({ behavior: 'smooth', block: 'start' });
     document.getElementById('deb-de-novo').addEventListener('click', function () { comeca(); raiz.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   }

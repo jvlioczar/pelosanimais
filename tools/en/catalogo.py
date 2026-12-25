@@ -83,7 +83,7 @@ ARGS = {
  'G6': ('Milk is necessary for your bones.', ['Milk makes bones strong', "You'll get osteoporosis", 'Children need milk'], 'Calcium is found in plants and fortified foods'),
  'G7': ('Only fish provides omega-3.', ['You have to eat fish twice a week', "Flaxseed doesn't give you DHA"], 'Fish get their DHA from algae, a direct source available to us'),
  'G9': ('Soy causes female hormones and cancer.', ['Soy feminizes men', 'Soy causes breast cancer', 'Soy is GMO poison'], "Phytoestrogens aren't estrogen; meta-analyses don't support the myth"),
- 'G10': ("Children and pregnant women can't be vegan.", ["That's child abuse", "The baby won't develop", 'Pregnant women need meat'], 'Major nutrition bodies consider it appropriate at every life stage, with planning'),
+ 'G10': ("Children and pregnant women can't be vegan.", ["That's child abuse", "The baby won't develop", 'Pregnant women need meat'], 'Nutrition associations have considered it appropriate at every life stage, with planning; the more cautious ones call for professional supervision'),
  'G11': ('Athletes need meat.', ['Nobody builds muscle without meat', "There's no such thing as a vegan bodybuilder"], 'There are elite vegan athletes; adequate protein intake is what matters'),
  'G13': ('I know someone who got sick being vegan.', ['My cousin got sick', 'An influencer quit veganism for health reasons', 'I saw an ex-vegan\'s story'], 'Anecdotal evidence; it confuses a badly planned diet with a vegan diet'),
  'G14': ("My body can't adapt.", ['I tried and felt sick', 'My blood type needs meat', 'Everybody is different'], 'The blood type diet has been refuted; individual complaints are rarely investigated'),

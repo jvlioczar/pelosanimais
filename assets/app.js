@@ -6,16 +6,30 @@
   var norm = function (s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
 
   /* índice de busca (assets/busca.json): carregado uma vez, quando alguém abre ou usa uma busca */
-  var dados = null, pedindo = null, esperando = [];
+  var dados = null, pedindo = null, falhou = false, esperando = [];
   var carrega = function (pronto) {
     if (dados) { pronto(); return; }
-    esperando.push(pronto);
+    if (esperando.indexOf(pronto) < 0) esperando.push(pronto);
     if (pedindo) return;
-    pedindo = fetch(base + 'assets/busca.json').then(function (r) { return r.json(); }).then(function (j) {
+    falhou = false;
+    pedindo = fetch(base + 'assets/busca.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
       // campos já normalizados: título, outras formas, subtítulo, descrição e palavras do conteúdo
       j.forEach(function (d) { d.n = [norm(d.t), norm(d.k), norm(d.s), norm(d.d), d.c || '']; });
       dados = j; esperando.forEach(function (f) { f(); }); esperando = [];
-    }).catch(function () { pedindo = null; });   // se a rede falhar, a próxima tecla tenta de novo, em vez de travar a busca
+    }).catch(function () {                       // se a rede falhar, a busca avisa, e a próxima tecla tenta de novo
+      if (dados) return;
+      pedindo = null; falhou = true;
+      var fs = esperando; esperando = []; fs.forEach(function (f) { f(); });
+    });
+  };
+  // Aviso no lugar dos resultados: carregando, falha na rede ou nada encontrado.
+  var recado = function (caixa, nada) {
+    var p = document.createElement('p');
+    p.textContent = dados ? nada : falhou ? 'A busca não carregou. Confira a conexão e tente de novo.' : 'Carregando a busca…';
+    caixa.appendChild(p); return p.textContent;
+  };
+  var recadoPerto = function (caixa) {
+    var p = document.createElement('p'); p.textContent = 'Nada com todas essas palavras. Os mais próximos:'; caixa.appendChild(p);
   };
   // Ordem dos resultados, por faixas (a faixa decide; a pontuação só desempata dentro dela):
   //   6. argumento com todas as palavras no título;
@@ -97,18 +111,40 @@
     }
     return [1, p];
   };
-  var procura = function (texto, max) {
-    var t = norm(texto).trim(), termos = t.split(/\s+/).filter(function (x) { return x.length >= 2; });
-    if (!termos.length || !dados) return [];
-    var achados = [];
-    dados.forEach(function (d, ordem) {
-      var r = pontua(d, t, termos);
-      if (r[0]) achados.push({ d: d, f: r[0], a: d.a || 0, p: r[1], o: ordem });
+  // Palavras que quase não ajudam a achar um argumento (já sem acento): só saem da busca quando a frase inteira não acha nada.
+  var VAZIAS = ' a o as os um uma uns umas de do da dos das em no na nos nas e ou que se com por para pra pro ao aos eu tu voce voces ele ela eles elas nos me te meu minha seu sua isso isto esse essa este esta ai la mas mais muito tambem ja so ate como quando porque pois entao eh ser foi era tem ter ha vai hein ne ta ok ah oh tipo assim ';
+  var temComeco = function (d, campos, termo) { return campos.some(function (c) { return achaTermo(d.n[c], termo) === 2; }); };
+  // Último recurso para frases longas: o item precisa ter pelo menos metade das palavras no título, nas outras formas ou no subtítulo.
+  var perto = function (d, termos) {
+    var n = 0, p = 0;
+    termos.forEach(function (x) {
+      if (temComeco(d, [0], x)) { n++; p += 3; }
+      else if (temComeco(d, [1, 2], x)) { n++; p += 2; }
     });
+    return n * 2 >= termos.length ? [d.a ? 4 : 2, n * 10 + p] : [0, 0];
+  };
+  var procura = function (texto, max) {
+    // a pontuação separa as palavras, mas não faz parte delas: "carne?" procura "carne"
+    var t = norm(texto).replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, ''), termos = t.split(/[^a-z0-9]+/).filter(function (x) { return x.length >= 2; });
+    if (!termos.length || !dados) return [];
+    var passa = function (conta) {
+      var l = [];
+      dados.forEach(function (d, ordem) { var r = conta(d); if (r[0]) l.push({ d: d, f: r[0], a: d.a || 0, p: r[1], o: ordem }); });
+      return l;
+    };
+    var firme = function (l) { return l.some(function (x) { return x.f > 1; }); };   // mais do que palavras parecidas
+    var achados = passa(function (d) { return pontua(d, t, termos); });
+    if (!firme(achados) && termos.length > 1) {
+      var fortes = termos.filter(function (x) { return VAZIAS.indexOf(' ' + x + ' ') < 0; }), outros = [];
+      if (fortes.length && fortes.length < termos.length) outros = passa(function (d) { return pontua(d, fortes.join(' '), fortes); });
+      if (firme(outros) || !achados.length) achados = outros;
+      if (!achados.length && fortes.length > 1) { achados = passa(function (d) { return perto(d, fortes); }); achados.perto = true; }
+    }
     // dentro da faixa: argumento do catálogo antes dos outros, depois os pontos;
     // empate: o título mais curto primeiro ("Veganismo" antes de "Veganismo abolicionista")
     achados.sort(function (a, b) { return b.f - a.f || b.a - a.a || b.p - a.p || a.d.t.length - b.d.t.length || a.o - b.o; });
-    return achados.slice(0, max).map(function (x) { return x.d; });
+    var saida = achados.slice(0, max).map(function (x) { return x.d; }); saida.perto = !!achados.perto;
+    return saida;
   };
 
   var hamb = $('.hamb'), menu = $('.menu');
@@ -146,26 +182,46 @@
   });
 
   /* busca */
-  var ov = $('#busca'), q = $('#q'), res = $('#res'), idx = -1;
-  function abre() { ov.hidden = false; q.value = ''; res.textContent = ''; q.focus(); carrega(function () { if (q.value) mostraBusca(); }); }
-  function fecha() { ov.hidden = true; }
+  var ov = $('#busca'), q = $('#q'), res = $('#res'), resN = $('#res-n'), idx = -1, volta = null;
+  function abre() {
+    if (ov.hidden) volta = document.activeElement;
+    ov.hidden = false; q.value = ''; res.textContent = ''; resN.textContent = ''; q.focus(); carrega(mostraBusca);
+  }
+  // Ao fechar, o foco volta para onde estava antes de abrir.
+  function fecha() {
+    if (ov.hidden) return;
+    ov.hidden = true;
+    if (volta && volta !== document.body && volta.focus) volta.focus({ preventScroll: true });
+    volta = null;
+  }
   $$('.bbusca').forEach(function (b) { b.addEventListener('click', abre); });
   ov.addEventListener('click', function (e) { if (e.target === ov) fecha(); });
   document.addEventListener('keydown', function (e) {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); abre(); }
     if (e.key === 'Escape') fecha();
   });
+  // Com a busca aberta, Tab circula entre o campo e os resultados, sem escapar para a página de trás.
+  ov.addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var fs = [q].concat($$('a', res)), prim = fs[0], ult = fs[fs.length - 1], onde = document.activeElement;
+    if (e.shiftKey && onde === prim) { e.preventDefault(); ult.focus(); }
+    else if (!e.shiftKey && onde === ult) { e.preventDefault(); prim.focus(); }
+  });
+  // Resultado na própria página (um verbete, por exemplo) também fecha a busca.
+  res.addEventListener('click', function (e) { if (e.target.closest('a') && !e.ctrlKey && !e.metaKey && !e.shiftKey) fecha(); });
   function mostraBusca() {
-    var t = norm(q.value).trim(); res.textContent = ''; idx = -1;
-    if (t.length < 2 || !dados) return;
+    var t = norm(q.value).trim(); res.textContent = ''; resN.textContent = ''; idx = -1;
+    if (t.length < 2) return;
     var ach = procura(q.value, 20);
-    if (!ach.length) { var p = document.createElement('p'); p.textContent = 'Nada encontrado. Tente outra palavra da objeção.'; res.appendChild(p); return; }
+    if (!ach.length) { resN.textContent = recado(res, 'Nada encontrado. Tente outra palavra da objeção.'); return; }
+    resN.textContent = ach.length + (ach.length === 1 ? ' resultado' : ' resultados');   // para leitores de tela
+    if (ach.perto) recadoPerto(res);
     ach.forEach(function (d) {
       var a = document.createElement('a'); a.href = base + d.u; a.textContent = d.t;
       var s = document.createElement('small'); s.textContent = d.s; a.appendChild(s); res.appendChild(a);
     });
   }
-  q.addEventListener('input', function () { carrega(mostraBusca); });
+  q.addEventListener('input', function () { carrega(mostraBusca); if (!dados) mostraBusca(); });
   q.addEventListener('keydown', function (e) {
     var ls = $$('a', res); if (!ls.length) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
@@ -242,11 +298,10 @@
   /* treino com cartões */
   var td = $('#t-dados');
   if (td) {
-    var D = JSON.parse(td.textContent), mod = $('#t-mod'), fila = [], pos = 0, sabia = 0, vistas = 0, cad = false, pr = false;
+    var D = JSON.parse(td.textContent), mod = $('#t-mod'), baralho = [], fila = [], pos = 0, sabia = 0, vistas = 0, cad = false, pr = false;
     var acha = function (c) { return D.cartas.filter(function (x) { return x.c === c; })[0]; };
     var mistura = function (l) { l = l.slice(); for (var i = l.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = l[i]; l[i] = l[j]; l[j] = t; } return l; };
     var carta = function () {
-      if (pos >= fila.length) { pos = 0; if (!cad) fila = mistura(fila); }
       var c = fila[pos];
       $('#t-cod').textContent = c.c; $('#t-cod').style.color = c.cor;
       $('#t-pos').textContent = (pos + 1) + ' de ' + fila.length;
@@ -263,13 +318,20 @@
       else if (pr) fila = mistura(D.premissas || []);
       else if (v.indexOf('fam:') === 0) fila = mistura(D.cartas.filter(function (x) { return x.fam === v.slice(4); }));
       else { cad = true; fila = D.cadeias[+v.slice(4)].cods.map(acha); }
-      pos = 0; sabia = 0; vistas = 0; $('#t-placar').textContent = ''; carta();
+      baralho = fila.slice(); pos = 0; sabia = 0; vistas = 0; $('#t-placar').textContent = ''; carta();
     };
     var proxima = function (ok) {
       vistas++; if (ok) sabia++;
-      $('#t-placar').textContent = 'Você sabia ' + sabia + ' de ' + vistas + '.';
+      var placar = 'Você sabia ' + sabia + ' de ' + vistas + '.';
       if (!ok && !cad) fila.push(fila[pos]);
-      pos++; carta();
+      pos++;
+      /* fim da rodada: mostra o resultado e recomeça com o baralho original, sem as cartas repetidas para rever */
+      if (pos >= fila.length) {
+        placar = 'Fim da rodada: você sabia ' + sabia + ' de ' + vistas + '. Uma nova já começou.';
+        pos = 0; sabia = 0; vistas = 0; fila = cad ? baralho.slice() : mistura(baralho);
+      }
+      $('#t-placar').textContent = placar; carta();
+      $('#t-ver').focus({ preventScroll: true });   // o botão clicado some; o foco segue para o próximo passo
     };
     $('#t-ver').addEventListener('click', function () { $('#t-res').hidden = false; this.hidden = true; $('#t-sabia').hidden = false; $('#t-rever').hidden = false; $('#t-sabia').focus(); });
     $('#t-sabia').addEventListener('click', function () { proxima(true); });
@@ -292,7 +354,8 @@
       var t = norm(hq.value).trim(); hres.textContent = '';
       hres.hidden = t.length < 2; if (hres.hidden) return;
       var ach = procura(hq.value, 8);
-      if (!ach.length) { var p = document.createElement('p'); p.textContent = 'Nada encontrado. Tente outra palavra.'; hres.appendChild(p); return; }
+      if (!ach.length) { recado(hres, 'Nada encontrado. Tente outra palavra.'); return; }
+      if (ach.perto) recadoPerto(hres);
       ach.forEach(function (d) {
         var a = document.createElement('a'); a.href = base + d.u;
         var m = /^([A-Z]\d{1,2})\. (.*)$/.exec(d.t);
@@ -301,7 +364,7 @@
       });
     };
     hq.addEventListener('focus', function () { carrega(function () {}); });
-    hq.addEventListener('input', function () { carrega(mostraH); });
+    hq.addEventListener('input', function () { carrega(mostraH); if (!dados) mostraH(); });
     /* divisória da família visível */
     var gs = $$('.guias a');
     /* a divisória troca no momento em que o bloco da família chega à altura das divisórias */
@@ -361,7 +424,8 @@
         var t = el('button', 'rac-tg', abertos[chave] ? '−' : '+'); t.type = 'button';
         t.setAttribute('aria-expanded', abertos[chave] ? 'true' : 'false');
         t.setAttribute('aria-label', (abertos[chave] ? 'Recolher' : 'Abrir') + ' ' + fs.length + ' caminhos de ' + c);
-        t.addEventListener('click', function () { if (abertos[chave]) delete abertos[chave]; else abertos[chave] = true; desenha(); });
+        t.addEventListener('click', function () { if (abertos[chave]) delete abertos[chave]; else abertos[chave] = true; desenha(); foca('rac-tg', chave); });
+        t.dataset.cam = chave;
         lin.appendChild(t);
       } else lin.appendChild(el('span', 'rac-tg rac-folha', ciclo ? '↺' : n.raiz ? '●' : '·'));
       var b = el('button', 'rac-rot'); b.type = 'button';
@@ -370,7 +434,8 @@
       if (motivo) b.appendChild(el('small', '', motivo));
       if (ciclo) b.appendChild(el('small', 'rac-ciclo', '↺ já apareceu neste ramo'));
       else if (n.raiz) b.appendChild(el('small', 'rac-ciclo', 'raiz'));
-      b.addEventListener('click', function () { escolhe(cam); if (window.matchMedia('(max-width:899px)').matches) atual.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
+      b.dataset.cam = chave;
+      b.addEventListener('click', function () { escolhe(cam); foca('rac-rot', chave); if (window.matchMedia('(max-width:899px)').matches) atual.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
       lin.appendChild(b); li.appendChild(lin);
       if (fs.length && abertos[chave]) {
         var ul = el('ul');
@@ -379,6 +444,8 @@
       }
       return li;
     };
+    /* a árvore é refeita a cada clique: devolve o foco ao botão equivalente */
+    var foca = function (cls, chave) { var x = $('.' + cls + '[data-cam="' + chave + '"]', arv); if (x) x.focus({ preventScroll: true }); };
     var desenha = function () {
       arv.textContent = '';
       if (!trilha.length) return;
@@ -391,7 +458,7 @@
       lista.textContent = '';
       trilha.forEach(function (t, i) {
         var li = el('li'), b = el('button', '', t); b.type = 'button';
-        b.addEventListener('click', function () { escolhe(trilha.slice(0, i + 1)); });
+        b.addEventListener('click', function () { escolhe(trilha.slice(0, i + 1)); atual.focus({ preventScroll: true }); });
         li.appendChild(b); lista.appendChild(li);
       });
       atual.textContent = ''; atual.style.setProperty('--c', n.cor);
@@ -414,7 +481,7 @@
         });
         atual.appendChild(g);
       } else {
-        atual.appendChild(el('p', 'rac-fim', n.raiz ? 'Esta é uma das raízes: o ponto onde a conversa costuma terminar. Daqui, quase sempre só resta a franqueza ou o fim da conversa.' : 'Ainda não há caminhos catalogados a partir deste argumento. Quando uma objeção se esgota, a conversa costuma voltar a uma das raízes: A8, J5 ou E15.'));
+        atual.appendChild(el('p', 'rac-fim', n.raiz ? 'Esta é uma das raízes: o ponto onde a conversa costuma terminar. Daqui, quase sempre só resta a franqueza ou o fim da conversa.' : 'Ainda não há caminhos catalogados a partir deste argumento. Quando uma objeção se esgota, a conversa costuma voltar a uma das raízes: A8, J6 ou E15.'));
         if (!n.raiz) {
           var gr = el('div', 'rac-opc');
           RD.raizes.forEach(function (rz) {
@@ -422,7 +489,7 @@
             var b = el('button', 'rac-op'); b.type = 'button'; b.style.setProperty('--c', d.cor);
             var t = el('span', 'rac-op-t'); t.appendChild(el('b', '', rz)); t.appendChild(document.createTextNode(' ' + d.f)); b.appendChild(t);
             b.appendChild(el('small', '', 'Raiz'));
-            b.addEventListener('click', function () { comeca(rz); });
+            b.addEventListener('click', function () { comeca(rz); atual.focus({ preventScroll: true }); });
             gr.appendChild(b);
           });
           atual.appendChild(gr);
@@ -438,6 +505,7 @@
     $('#rac-mais').addEventListener('click', function () {
       // abre mais um nível: todo ramo visível e fechado (que não seja repetição) passa a mostrar os seus caminhos
       $$('.rac-tg[aria-expanded="false"]', arv).forEach(function (t) { t.click(); });
+      this.focus({ preventScroll: true });
     });
     $('#rac-menos').addEventListener('click', function () { abertos = {}; abrePara(trilha); desenha(); });
     atual.tabIndex = -1;

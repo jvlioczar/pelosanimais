@@ -111,16 +111,22 @@ def motivo(s):
 
 def copia_assets(src, dst):
     os.makedirs(dst, exist_ok=True)
+    usados = set()
     for n in os.listdir(src):
         a = os.path.join(src, n)
         if not os.path.isfile(a) or n in ('busca.json', 'share.png'): continue
         if n.endswith('.js'):
             t = open(a, encoding='utf-8').read()
             # Apostrophes between letters (today's, don't) become typographic: a straight ' would close the JS string it lands in.
-            for pt, en in _JS: t = t.replace(pt, re.sub(r"(?<=[A-Za-z])'(?=[A-Za-z])", '’', en))
+            for pt, en in _JS:
+                if pt in t: usados.add(pt)
+                t = t.replace(pt, re.sub(r"(?<=[A-Za-z])'(?=[A-Za-z])", '’', en))
             t = caminho(t)
             open(os.path.join(dst, n), 'w', encoding='utf-8', newline='\n').write(t)
         else: shutil.copyfile(a, os.path.join(dst, n))
+    # A text changed in the Portuguese scripts without its pair here would stay in Portuguese on the English site.
+    sobra = [pt for pt, _ in JS if pt not in usados]
+    if sobra: raise SystemExit('tools/en/ui.py: JS strings not found in assets/*.js:\n  ' + '\n  '.join(sobra))
 
 def llms(site, nome, desc):
     ls = [('Start here', 'start-here.html'), ('All arguments', '#arguments'), ('Simulated debate', 'debate.html'), ('Practice answers', 'practice.html'),
