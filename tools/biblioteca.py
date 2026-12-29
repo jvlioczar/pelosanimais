@@ -44,6 +44,7 @@ LIVROS = [
 
 SITES = [
     ('Senciência e Ética', 'As 248 objeções da coleção de Luciano Carlos Cunha, com respostas', 'https://sentienceandethics.org/pt/desbancando.html'),
+    ('WikiVeg', 'Receitas, produtos, marcas, mapa e um guia de argumentação para quem quer viver sem explorar animais', 'https://wikiveg.com/'),
     ('Senciência', 'Textos sobre ética animal e especismo', 'https://senciencia.org/'),
     ('Veganismos', 'Publicação no Medium sobre veganismo e ética animal', 'https://medium.com/veganismo-s'),
     ('Argumentos em defesa dos animais', 'Respostas organizadas por tema', 'https://www.alyssonaugusto.com.br/argumentos'),

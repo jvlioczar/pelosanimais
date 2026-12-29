@@ -440,8 +440,8 @@ details.item summary:hover{background:#ffeb5b66}details.item[open]{background:#f
 .bbusca kbd{display:none}
 .menu a{padding:7px 8px}
 /* bloco Aprofunde no Questão de Ética */
-.qe{margin:26px 0 8px;background:#fff;border:1.5px solid var(--tinta2);border-radius:14px;padding:6px 18px 12px}
-.qe h2{margin-top:12px}.qe p{margin:.2em 0 .5em}.qe ul{margin:0;padding-left:1.1em}.qe li{margin:.3em 0}
+.qe{margin:26px 0 8px;background:var(--tinta2);color:#fff;border:1.5px solid var(--tinta2);border-radius:14px;padding:6px 18px 12px}
+.qe h2,.qe p,.qe li,.qe small{color:#fff}.qe a{color:var(--amarelo)}.qe h2{margin-top:12px;font-family:var(--serif);font-weight:800}.qe-nome{font-family:'Fraunces',Georgia,serif;font-weight:700}.qe p{margin:.2em 0 .5em}.qe ul{margin:0;padding-left:1.1em}.qe li{margin:.3em 0}
 .qe small{font:600 .72rem var(--mono);text-transform:uppercase;letter-spacing:.05em;opacity:.75;white-space:nowrap}
 /* grade dos argumentos mais ouvidos, no topo da home */
 .comuns-w{margin:4px auto 30px;max-width:1040px;text-align:left}
@@ -505,6 +505,7 @@ details.item summary:hover{background:#ffeb5b66}details.item[open]{background:#f
  .cena{background:#fff!important;color:#000!important;border-bottom:2px solid #000!important;padding:0 0 10pt!important}
  .cena h1,.cena .trilha,.cena a,.tese-c,.tese-c p,h1,h2,h3{color:#000!important}
  .fala,.tese-c,.aviso-ind,.bloco,.qe,.retorno{background:#fff!important;box-shadow:none!important;border:1px solid #999!important;break-inside:avoid}
+ .qe,.qe h2,.qe p,.qe li,.qe small,.qe a{color:#000!important}
  .painel[hidden]{display:block!important}.painel{break-before:auto}
  .paineis a[href^="http"]::after{content:" (" attr(href) ")";font-size:.82em;word-break:break-all}
  table,tr,svg{break-inside:avoid}h2,h3{break-after:avoid}

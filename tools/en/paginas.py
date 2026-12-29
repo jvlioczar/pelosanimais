@@ -821,6 +821,7 @@ LIVROS = {
 import json as _json, os as _os
 LIVROS.update({_l['t']: _l['en'] for _l in _json.load(open(_os.path.join(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))), 'data', 'novos', 'biblioteca.json'), encoding='utf-8'))['livros']})
 SITES = {
+ 'https://wikiveg.com/': ('WikiVeg', 'Recipes, products, brands, a map and an argument guide for living without exploiting animals'),
  'https://www.sentientism.info': ('Sentientism', 'A worldview committed to evidence, reason and compassion for all sentient beings, with a community and interviews'),
  'https://s-risks.org': ('Reducing Risks of Future Suffering', 'A blog on risks of large-scale suffering in the future, including those linked to artificial intelligence'),
  'https://sentience-research.org': ('Sentience Research', 'A research project on identifying, measuring and understanding sentience in animals, humans and machines'),
@@ -857,7 +858,7 @@ SITES = {
  'https://www.alyssonaugusto.com.br/argumentos': ('Argumentos em defesa dos animais', 'Answers organized by topic, in Portuguese'),
  'https://veganagente.com.br/falacias-antiveganas/': ('Guia de falácias antiveganas', 'A guide to anti-vegan fallacies, in Portuguese'),
 }
-SITES_URL = {'https://sentienceandethics.org/pt/desbancando.html': QE_EN + 'debunking-objections.html', 'https://www.animal-ethics.org/pt/': 'https://www.animal-ethics.org/', 'https://yourveganfallacyis.com/pt-br': 'https://yourveganfallacyis.com/en'}
+SITES_URL = {'https://wikiveg.com/': 'https://wikiveg.com/en', 'https://sentienceandethics.org/pt/desbancando.html': QE_EN + 'debunking-objections.html', 'https://www.animal-ethics.org/pt/': 'https://www.animal-ethics.org/', 'https://yourveganfallacyis.com/pt-br': 'https://yourveganfallacyis.com/en'}
 
 # Long texts of build.py (module-level constants)
 TEXTOS = {

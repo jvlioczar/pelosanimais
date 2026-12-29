@@ -583,7 +583,7 @@ def qe_bloco(c):
         t, u = (en.qe(*k) if EN else None) or (QE_CAPS[k][0] + L('', ' (in Portuguese)'), QE_URL + QE_CAPS[k][1])
         return f'<li><a href="{u}" {EXT}>{e(t)}</a> <small>Vol. {ROMANOS[k[0] - 1]}, cap. {k[1]}</small></li>'
     itens = ''.join(item(k) for k in QE[c])
-    return f'<div class="qe"><h2 id="aprofunde">Aprofunde no Senciência e Ética</h2><p>Capítulos da coleção <em>Uma Jornada pela Ética Animal</em>, em acesso aberto, que discutem este argumento com mais detalhe:</p><ul>{itens}</ul></div>'
+    return f'<div class="qe"><h2 id="aprofunde">Aprofunde no <span class="qe-nome">Senciência e Ética</span></h2><p>Capítulos da coleção <em>Uma Jornada pela Ética Animal</em>, em acesso aberto, que discutem este argumento com mais detalhe:</p><ul>{itens}</ul></div>'
 # Cadeia acrescentada depois do doc original, com argumentos novos (2026-11-15)
 CADEIAS.append(dict(n='Consumo consciente', cods=['I14', 'B4', 'B16', 'C13', 'B3', 'B2'], fim='A8 ("são só animais") e J6 ("carne é gostosa")'))
 CADEIAS_LONGAS = [('Conversa informal', 'Começa na Parte DIR, foge para a IND e volta à DIR.', ['C1', 'C5', 'G2', 'G4', 'H1', 'H2', 'L12', 'K1', 'E1']),
@@ -1016,7 +1016,7 @@ def page(path, title, desc, corpo, atual='', tipo='WebPage', trilha=(), pergunta
 <link rel="manifest" href="{pre}manifest.webmanifest"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Fraunces:opsz,wght@9..144,700&display=swap"/>
 <link rel="stylesheet" href="{pre}assets/style.css?v={VER_CSS}"/>
 <script>try{{if(!localStorage.getItem("gv-visto")){{document.documentElement.classList.add("chegada");localStorage.setItem("gv-visto","1")}}}}catch(e){{}}</script>
 <script src="https://biblioverse.org/superbar.js" async></script>
@@ -1781,7 +1781,7 @@ def pagina_biblioteca():
                   + (f'<a class="btn peq" href="{e(b["u"])}" {EXT}>{e(b["ul"])} ↗</a>' if b['u'] else '<span class="selo">Link em breve</span>') + '</div></article>')
     chips = ''.join(f'<button class="chip" type="button" data-g="foco" data-v="{v}" aria-pressed="{"true" if not v else "false"}">{e(t)}</button>' for v, t in [('', 'Todos')] + list(biblioteca.FOCOS.items()))
     chips += ''.join(f'<button class="chip" type="button" data-g="lingua" data-v="{v}" aria-pressed="{"true" if not v else "false"}">{t}</button>' for v, t in (('', 'Qualquer idioma'), ('PT', 'Em português'), ('EN', 'Em inglês'), ('ES', 'Em espanhol')))
-    sites = ''.join(f'<a class="bib-site" href="{e(u)}" {EXT}><b>{e(n)}</b><span>{e(d)}</span></a>' for n, d, u in sorted(biblioteca.SITES, key=lambda x: x[0].casefold()))
+    sites = ''.join(f'<a class="bib-site" href="{e(u)}" {EXT}><b>{e(n)}</b><span>{e(d)}</span></a>' for n, d, u in sorted(biblioteca.SITES, key=lambda x: 'senciênci' if 'wikiveg.com' in x[2] else x[0].casefold()))
     orgs = ''.join(f'<a class="bib-site" href="{e(u)}" {EXT}><b>{e(n)}</b><span>{e(d)}</span></a>' for n, d, u in sorted(biblioteca.ORGS, key=lambda x: x[0].casefold()))
     corpo = cabeca('<a href="./">Início</a>', 'Biblioteca', 'Livros para aprender a argumentar pelos animais: respostas às objeções mais comuns, os fundamentos éticos e a psicologia que sustenta o hábito de comer animais.') + f'''<section class="secao"><div class="wrap">
 <div class="filtros bib-filtros">{chips}<span id="bib-n" aria-live="polite">{len(biblioteca.LIVROS)} {L("livros", "books")}</span></div>
